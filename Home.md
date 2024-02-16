@@ -35,12 +35,13 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 
 
 ### Persona:
+![WhatsApp Image 2024-02-16 at 12 58 28](https://github.com/QuyNg13/project-tech-team-5/assets/144113791/e572c710-225a-44db-b055-63030d938c20)
 
 ### Jobstories:
  
-### Wireframes met states:
+### Wireframes met states (low-fi)
 
-### Stijlblad:
+### Stijlblad: (aan einde)
 
 ### Moodboard (niet verplicht):
 
