@@ -49,6 +49,11 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 Onze website heeft de volgende Requirements nodig:
 
 ### Doelgroep:
+De doelgroep bestaat uit mensen die het leuk vinden om spellen te spelen en dit graag met anderen wil delen. Zowel jongere als ouderen kunen gebruik maken van de website om iemand te vinden om samen mee te spelen. De doelgroep heeft behoefte aan sociale interactie en willen graag een diversiteit aan spellen zien. 
+
+functionaliteiten:
+* Een community opbouwen
+* Real-time interactie
 
 
  
