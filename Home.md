@@ -15,7 +15,7 @@ Mensen zoeken die dezelfde interesses delen over een bepaald soort huisdier, en 
 
 
 
-### - Gekozen concept uitwerken:
+### Gekozen concept uitwerken:
 Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling is dat mensen kunnen filteren op het volgende:
 
 - Soort game/spel
