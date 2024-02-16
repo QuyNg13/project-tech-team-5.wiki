@@ -34,20 +34,20 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 
 
 
-### - Persona:
+### Persona:
 
-### - Jobstories:
+### Jobstories:
  
-### - Wireframes met states:
+### Wireframes met states:
 
-### - Stijlblad:
+### Stijlblad:
 
-### - Moodboard (niet verplicht):
+### Moodboard (niet verplicht):
 
-### - Requirementlist:
+### Requirementlist:
 Onze website heeft de volgende Requirements nodig:
 
-### - Doelgroep:
+### Doelgroep:
 
 
  
