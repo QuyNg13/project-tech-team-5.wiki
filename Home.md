@@ -3,7 +3,7 @@
 
 ## CONCEPT: 
 
-- 3 ideeën en onderbouwen.
+### Ideeën en onderbouwen.
 1. Sport:
 Om mensen te vinden waarmee je een bepaalde sport kan uitvoeren als je niemand hebt.
 
