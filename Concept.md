@@ -3,7 +3,7 @@
 
 ## CONCEPT: 
 
-### Ideeën en onderbouwen.
+- 3 ideeën en onderbouwen.
 1. Sport:
 Om mensen te vinden waarmee je een bepaalde sport kan uitvoeren als je niemand hebt.
 
@@ -30,7 +30,7 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 - Zoeken op specifiek spel, mensen kunnen community's aanmaken (groepen)
 - Speelduur (hoe lang wil je bezig zijn)
 - Moeilijkheidsgraad
-
+- Meeting plek (bijvoorbeeld arcade restaurant 
 
 
 
@@ -38,6 +38,12 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 ![WhatsApp Image 2024-02-16 at 12 58 28](https://github.com/QuyNg13/project-tech-team-5/assets/144113791/e572c710-225a-44db-b055-63030d938c20)
 
 ### Jobstories:
+
+1. Wanneer ik samen een spelletje wil spelen, wil ik mensen zoeken met onze website. Zodat ik samen het spelletje kan spelen.
+2. Wanneer ik een nieuw spel heb gekocht, wil ik mensen zoeken met onze website. Zodat ik een nieuwe ervaring samen met iemand kan delen.
+3. Wanneer ik een bordspel heb, wil ik graag iemand zoeken via onze website. Want ik moet het iemand spelen. 
+4. Wanneer ik een team zoek, gebruik ik de website. Hierdoor kan ik makkelijk nieuwe spelers vinden of een vast team. 
+5. Wanneer ik met iemand over mijn favoriete spel wil praten, gebruik ik hiervoor de website. Hierdoor kan ik mijn kennis discussiëren. 
  
 ### Wireframes met states (low-fi)
 
@@ -48,12 +54,25 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 ### Requirementlist:
 Onze website heeft de volgende Requirements nodig:
 
-### Doelgroep:
-De doelgroep bestaat uit mensen die het leuk vinden om spellen te spelen en dit graag met anderen wil delen. Zowel jongere als ouderen kunen gebruik maken van de website om iemand te vinden om samen mee te spelen. De doelgroep heeft behoefte aan sociale interactie en willen graag een diversiteit aan spellen zien. 
+####Must have
+* Filters
+* Inloggen
+* Sortering
+* Registratie/Account aanmaken (welke spellen heb je, wat zoek je etc.)
 
-functionaliteiten:
-* Een community opbouwen
-* Real-time interactie
+####Should have
+* Zoek functie 
+* Data toevoegen aan een eigenschap door de gebruiker
+
+####Could have
+* Chat functie 
+* Trending van spellen
+* Algoritme
+* Response (Echt als we het willen en kunnen)
+* Gebruiker wordt begroet door onze websitesf
+
+
+### Doelgroep:
 
 
  
