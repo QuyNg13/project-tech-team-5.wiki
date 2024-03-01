@@ -54,17 +54,17 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 ### Requirementlist:
 Onze website heeft de volgende Requirements nodig:
 
-####Must have
+#### Must have
 * Filters
 * Inloggen
 * Sortering
 * Registratie/Account aanmaken (welke spellen heb je, wat zoek je etc.)
 
-####Should have
+#### Should have
 * Zoek functie 
 * Data toevoegen aan een eigenschap door de gebruiker
 
-####Could have
+#### Could have
 * Chat functie 
 * Trending van spellen
 * Algoritme
