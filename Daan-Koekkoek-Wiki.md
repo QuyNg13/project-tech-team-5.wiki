@@ -59,20 +59,20 @@ E. Samen ontwerpen
 
 </details>
 
-### Mijn Taak
+### Week 1
 Het concept van ons is een spellen vinder
 
 <details> 
-<summary> Week 1 </summary>
+<summary> Mijn taken </summary>
+</details>
+<details> 
+<summary> Mijn proces </summary>
+</details>
+<details> 
+<summary> Feedbackvragen </summary>
+
 </details>
 
-<details> 
-<summary> Week 2 </summary>
-</details>
-
-<details> 
-<summary> Week 3 </summary>
-</details>
 
 ***
 
