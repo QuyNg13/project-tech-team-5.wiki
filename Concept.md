@@ -49,7 +49,8 @@ Wij hebben gekozen voor het idee voor Gaming, en alles daar omheen. De bedoeling
 
 ### Stijlblad: (aan einde)
 
-### Moodboard (niet verplicht):
+### Moodboard:
+![test 3](https://github.com/QuyNg13/project-tech-team-5/assets/144113791/4014821c-0a3e-413c-9132-ebf424706783)
 
 ### Requirementlist:
 Onze website heeft de volgende Requirements nodig:
