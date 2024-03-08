@@ -89,6 +89,13 @@ Het concept van ons is een spellen vinder
 
 <details> 
 <summary> Week 3 </summary>
+
+## Mijn Week
+Ik ben vooral bezig geweest met het onderzoeken van de kennis stof van de afgelopen week. De reden voor mijn keuze was omdat ik achterliep met mijn kennis en mogelijkheden waren. Daarnaast had ik deze week weinig tijd om echt goed aan mijn werk te zitten
+
+##
+
+
 </details>
 
 ***
