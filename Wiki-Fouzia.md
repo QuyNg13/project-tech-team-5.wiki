@@ -29,6 +29,6 @@ hulpvragen (om hulp vragen bij een bepaald onderwerp)
 - Wat laat je zien als er geen data is?
 - Hoe bepaal ik aan welke feature ik ga werken en waar kan ik het beste beginnen?
 
-#Week 5
+# Week 5
 - Hoe voeg je afbeeldingen voor profielen toe aan MongoDB? (Blijkbaar mbv Multer). Hier ga ik later nog naar kijken
 - Hoe gebruik ik een EJS template en wanneer heb ik deze nodig?
