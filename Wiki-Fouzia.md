@@ -32,3 +32,4 @@ hulpvragen (om hulp vragen bij een bepaald onderwerp)
 # Week 5
 - Hoe voeg je afbeeldingen voor profielen toe aan MongoDB? (Blijkbaar mbv Multer). Hier ga ik later nog naar kijken
 - Hoe gebruik ik een EJS template en wanneer heb ik deze nodig?
+- Wanneer gebruik ik const { ObjectId } = require('mongodb') ?
