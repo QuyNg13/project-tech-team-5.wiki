@@ -33,3 +33,11 @@ hulpvragen (om hulp vragen bij een bepaald onderwerp)
 - Hoe voeg je afbeeldingen voor profielen toe aan MongoDB? (Blijkbaar mbv Multer). Hier ga ik later nog naar kijken
 - Hoe gebruik ik een EJS template en wanneer heb ik deze nodig?
 - Wanneer gebruik ik const { ObjectId } = require('mongodb') ?
+
+Ik vind het soms nog wel lastig om te bedenken waar ik moet beginnen en wat ik nodig heb om een detailpagina te maken voor gebruikers. Deze week heb ik gekeken naar hoe ik het profiel van een specifieke gebruiker kan ophalen. Dit is gelukt met de volgende code: 
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/0a22585f-7415-4a2e-8c0b-a0cc527a6e58)
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/f7659288-889b-4bc4-97e8-b59d3c900828)
+
+Ik vraag mij af of het wel handig is om mij te richten op 1 gebruiker en hoe ik het beste verder kan werken. Wat heb ik nodig om iets moois neer te zetten? Voor mijn gevoel begrijp ik niet altijd wat er nodig is. 
+
+Is het goed om de gebruiker op te uit de database? of kan ik dat beter anders aanpakken? 
