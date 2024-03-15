@@ -58,6 +58,8 @@ E. Samen ontwerpen
 * Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
 
 </details>
+
+<details>
 ### Week 1 van mijn opdracht
 
 Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
