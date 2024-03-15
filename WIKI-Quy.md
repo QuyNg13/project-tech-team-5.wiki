@@ -1,4 +1,5 @@
 # week 3
+<details>
 
 ## Concept
 Ik heb deze week een MongoDB database gemaakt door middel van de instructie van MongoDB en ervoor gezorgd dat er gebruiker in opgeslagen kunnen worden ddoorm iddel van een form. Ik heb deze code op github gezet.
