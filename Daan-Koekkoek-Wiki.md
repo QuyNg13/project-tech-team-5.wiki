@@ -52,9 +52,10 @@ te kijken hoe ik mijn layout eruit wil laten zien.
 te kijken hoe ik mijn layout eruit wil laten zien.
 
 <img width="400" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-</details>
 
 te kijken hoe ik mijn layout eruit wil laten zien.
+
+</details>
 
 ***
 
