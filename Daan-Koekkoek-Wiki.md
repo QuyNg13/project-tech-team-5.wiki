@@ -30,7 +30,8 @@ Het concept van ons is een spellen vinder
 </details>
 
 ***
-<summary> ### Week 1 </summary>
+
+### Week 1
 <details>
 
 Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
