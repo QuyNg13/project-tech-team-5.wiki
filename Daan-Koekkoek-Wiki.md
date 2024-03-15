@@ -30,37 +30,8 @@ Het concept van ons is een spellen vinder
 </details>
 
 ***
-
-### Compotenties
-
-<details> 
-<summary>  Welke Compotenties moet ik aanhouden?  </summary>
-
-Dit zijn de compotenties waaran je moet werken voor mijn project
-
-A. Oriënteren en begrijpen
-* Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
-
-B. Verbeelden en conceptualiseren
-* Vertaalt het belang van eindgebruikers naar ideeën en concepten.
-
-C. Prototypen en uitwerken
-* Maakt passende prototypes als onderdeel van het iteratief ontwerpproces
-* Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp uit te werken
-
-D. Evalueren
-* Evalueert met belanghebbenden of het prototype beantwoordt aan randvoorwaarden
-* Is kritisch op eigen werk met als doel te verbeteren en zoekt actief naar feedback
-* Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren
-
-E. Samen ontwerpen
-* Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig
-* Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
-
-</details>
-
+<summary> ### Week 1 </summary>
 <details>
-### Week 1 van mijn opdracht
 
 Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
 
@@ -104,4 +75,34 @@ Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig w
 <summary> Bronnen externe hulp </summary>
 
 </details>
+
+***
+
+
+<details> 
+<summary>  Welke Compotenties moet ik aanhouden?  </summary>
+
+Dit zijn de compotenties waaran je moet werken voor mijn project
+
+A. Oriënteren en begrijpen
+* Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
+
+B. Verbeelden en conceptualiseren
+* Vertaalt het belang van eindgebruikers naar ideeën en concepten.
+
+C. Prototypen en uitwerken
+* Maakt passende prototypes als onderdeel van het iteratief ontwerpproces
+* Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp uit te werken
+
+D. Evalueren
+* Evalueert met belanghebbenden of het prototype beantwoordt aan randvoorwaarden
+* Is kritisch op eigen werk met als doel te verbeteren en zoekt actief naar feedback
+* Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren
+
+E. Samen ontwerpen
+* Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig
+* Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep
+
+</details>
+
 
