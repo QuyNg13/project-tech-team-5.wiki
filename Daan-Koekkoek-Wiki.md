@@ -32,8 +32,8 @@ Het concept van ons is een spellen vinder
 ***
 
 ### Week 1
-<details>
 
+<details>
 Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
 
 Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig was, door persoonlijke redenenen. Ik had eerst verschillende HTML detail bestanden gemaakt, om te kijken hoe ik mijn layout eruit wil laten zien.
@@ -46,6 +46,8 @@ Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig w
 
 <img width="400" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
 </details>
+
+***
 
 <details> 
 <summary> Onderzoek Bronnen </summary>
