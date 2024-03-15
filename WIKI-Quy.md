@@ -12,3 +12,17 @@ Is wat ik heb gedaan duidelijk voor alle andere teamleden? Maak ik goed gebruik 
 
 ## Hulpvragen
 Hoe kunnen wij effectief samenwerken in GitHub. Hoe moeten wij daarmee omgaan? 
+
+# week 4
+<details>
+
+## Concept
+
+
+## Process
+
+
+## Feedbackvragen
+
+
+## Hulpvragen
