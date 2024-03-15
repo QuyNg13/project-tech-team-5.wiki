@@ -238,6 +238,7 @@ te kijken hoe ik mijn layout eruit wil laten zien.
 * https://www.youtube.com/watch?v=xwKbtUP87Dk&ab_channel=TopknotClare
 * http://cheatsheets.shecodes.io/javascript
 * https://ilovecoding.org/blog/js-cheatsheet
+* https://github.com/mbeaudru/modern-js-cheatsheet
 
 </details> 
 
