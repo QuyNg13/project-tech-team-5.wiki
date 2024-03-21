@@ -43,3 +43,28 @@ Is de taakverdeling nu goed of zegt Danny dat het compleet anders moet?
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 Wat zouden we kunnen doen als er geen data is voor de zoektermen van de gebruiker, moeten we misschien een functie maken met "bedoel je misschien het volgende?"
+
+
+
+## Feedback sessie met groepje week 5
+
+### Product verslag: (wat heb je gedaan?)
+
+### Proces verslag: (hoe heb je het gedaan?)
+
+### Feedback vragen: (vragen over de functionaliteit van je product)
+
+### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+
+
+
+## Feedback sessie met groepje week 6
+
+### Product verslag: (wat heb je gedaan?)
+
+### Proces verslag: (hoe heb je het gedaan?)
+
+### Feedback vragen: (vragen over de functionaliteit van je product)
+
+### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+
