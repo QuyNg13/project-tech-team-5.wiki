@@ -68,13 +68,10 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 **Code:**
 document.getElementById('searchButton').addEventListener('click', searchGame);
 document.getElementById('gameinfo').innerHTML = gameInfo
-
 function searchGame() {
     const apiKey = '6e440f5967c14e1a94ac6f44d69c4386';
     const apiUrl = 'https://api.rawg.io/api/games';
-
     const gameName = document.getElementById('gameNameInput').value;
-
 fetch(`${apiUrl}?key=${apiKey}&search=${gameName}`)
     .then(response => {
         if (!response.ok) {
@@ -105,8 +102,6 @@ fetch(`${apiUrl}?key=${apiKey}&search=${gameName}`)
         console.error('There was a problem with the fetch operation:', error);
     });
 }
-
-
 
 
 
