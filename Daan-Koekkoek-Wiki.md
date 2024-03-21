@@ -81,7 +81,6 @@ fetch(`${apiUrl}?key=${apiKey}&search=${gameName}`)
     })
     .then(data => {
         const game = data.results[0]; // Assuming first result is the desired game
-
         if (game) {
             const gameInfo = `
               <h1>${game.name}</h1>
