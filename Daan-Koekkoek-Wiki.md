@@ -58,6 +58,7 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 ### **Start van mijn API**
 <details>
 <summary> Samenvatting </summary>
+
 ### De API
 Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
@@ -74,6 +75,7 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 <details>
 <summary> Reflectie </summary>
+
 ### Wat heb ik geleerd deze week
 * Hoe een eigen Node.js webserver op te zetten met verschillende routes.
 * Het genereren van pagina's met een templating engine en het creëren van views.
@@ -94,28 +96,35 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 <details>
 <summary> Feedback sessie </summary>
+
 ### Samenvatting
 </details>
+
 
 
 
 ***
 
 
+
+
 # **Week 5** 
-### **API Fetchen**
+### **Start van mijn API**
 <details>
-<summary> Samenvatting Lessen </summary>
-### Leerstof
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+<summary> Samenvatting </summary>
 
-<details>
-<summary> Samenvatting mijn taak </summary>
-### Verder werken met API
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+### De API
+Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
+Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+
+Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+
+> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
+> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+</details>
 
 
 <details>
@@ -141,34 +150,34 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 
 <details>
 <summary> Feedback sessie </summary>
+
 ### Samenvatting
 </details>
 
-
-
-
-
-
 ***
+
 
 
 
 
 
 # **Week 6** 
-### **API Fetchen**
+### **Start van mijn API**
 <details>
-<summary> Samenvatting Lessen </summary>
-### Leerstof
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+<summary> Samenvatting </summary>
 
-<details>
-<summary> Samenvatting mijn taak </summary>
-### Verder werken met API
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+### De API
+Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
+Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+
+Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+
+> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
+> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+</details>
 
 
 <details>
@@ -194,26 +203,35 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 
 <details>
 <summary> Feedback sessie </summary>
+
 ### Samenvatting
 </details>
 
-
 ***
+
+
+
+
+
+
 
 # **Week 7** 
-### **API Fetchen**
+### **Start van mijn API**
 <details>
-<summary> Samenvatting Lessen </summary>
-### Leerstof
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+<summary> Samenvatting </summary>
 
-<details>
-<summary> Samenvatting mijn taak </summary>
-### Verder werken met API
-In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
-</details>
+### De API
+Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
+Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+
+Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+
+> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
+> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
+> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+</details>
 
 
 <details>
@@ -239,17 +257,11 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 
 <details>
 <summary> Feedback sessie </summary>
+
 ### Samenvatting
 </details>
 
-
-
-
-
-
 ***
-
-
 
 
 
