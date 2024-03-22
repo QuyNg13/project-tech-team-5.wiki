@@ -76,14 +76,27 @@ Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde
 </details>
 
 ## Feedback sessie met groepje week 6
-<details>
 
 ### Product verslag: (wat heb je gedaan?)
 
+Deze week heb ik me gericht op het maken van zowel de detailpagina voor specifieke spellen (plus de gebruikers bekijken die dit spel leuk vinden) als de homepagina met filters en een zoekfunctie om specifieke spellen te vinden. 
+
+Ik heb ook onderzoek gedaan naar wat er van mij verwacht wordt bij het maken van pagina's (denk hierbij aan de invulling, moet ik de backend oppakken of wordt dat door iemand anders gedaan?), vooral in samenwerking met Daan die mij uiteindelijk vertelde dat hij de API ging fixen en ik de opzet moest maken zodat hij wist waar hij alles moest plaatsen. 
+
+Daarnaast heb ik opnieuw geleerd hoe ik CSS kan gebruiken met nth-of-type en grid, omdat dit nog een beetje vaag voor me was dit heb ik gedaan door onderzoek te doen naar de onderwerpen om online videos te kijken en op verschillende pagina's informatie te lezen hierover.
+
+Ook heb ik onderzoek gedaan naar hoe ik filters kan implementeren met de data van Daan en Fouzia, wat ik nog erg lastig vond. Na overleg hebben we besloten om eerst de homepagina te maken omdat daar al genoeg data voor beschikbaar is, en dan kunnen we later de detailpagina voor specifieke spellen afmaken, aangezien de data daarvoor nog niet compleet is.
+
 ### Proces verslag: (hoe heb je het gedaan?)
+
+Tijdens het maken van zowel de detailpagina als de homepagina heb ik gemerkt dat ik nog wat moeite had met sommige CSS-concepten, dus heb ik daar extra aandacht aan besteed. Door onderzoek te doen en wat tutorials te volgen, heb ik een beter begrip gekregen van hoe ik nth-of-type en grid effectief kan gebruiken, omdat dit alweer een tijdje geleden was voor mij was het fijn om een refresher te krijgen. Ook ben ik nog aan het uitzoeken hoe ik de data kan ophalen uit de data die de rest van mijn groepje aan mij laat zien, maar ik denk dat na een aantal video's en tutorials het mij wel moet lukken!
 
 ### Feedback vragen: (vragen over de functionaliteit van je product)
 
-### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
-</details>
+- Wat vinden jullie van de homepagina met de filters en zoekfunctie? Zijn er nog suggesties voor verbetering?
+- Hebben jullie ideeën voor wat we kunnen toevoegen als animatie bijvoorbeeld om de website aantrekkelijk te maken?
 
+### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+
+Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en frontend, ondanks dat ik verantwoordelijk ben voor de frontend moet er toch bepaalde data opgehaald worden die ik moet verwerken in mijn code. Hoe kan ik dat het beste aanpakken?
+r
