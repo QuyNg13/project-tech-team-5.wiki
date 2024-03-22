@@ -72,8 +72,9 @@ Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde
 
 
 </details>
-## Feedback sessie met groepje week 6
 
+## Feedback sessie met groepje week 6
+<details>
 ### Product verslag: (wat heb je gedaan?)
 
 ### Proces verslag: (hoe heb je het gedaan?)
@@ -81,4 +82,5 @@ Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde
 ### Feedback vragen: (vragen over de functionaliteit van je product)
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+</details>
 
