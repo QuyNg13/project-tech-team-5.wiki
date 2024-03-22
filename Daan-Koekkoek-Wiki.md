@@ -93,108 +93,11 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 
 
+***
 
 
 
-
-### Week 5
-
-<details>
-<summary> Start van mijn week </summary>
-Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
-
-Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig was, door persoonlijke redenenen. Ik had eerst verschillende HTML detail bestanden gemaakt, om te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-</details>
-
-
-
-
-
-
-
-
-
-
-
-### Week 6
-
-<details>
-<summary> Start van mijn week </summary>
-Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
-
-Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig was, door persoonlijke redenenen. Ik had eerst verschillende HTML detail bestanden gemaakt, om te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-</details>
-
-
-
-
-
-
-
-
-
-
-
-### Week 7
-
-<details>
-<summary> Start van mijn week </summary>
-Mijn eerste opdracht waarbij ik bezig ben geweest was het maken van een API en deze uiteindelijk fetchen naar een detail pagina. Ik vond het zelf erg lastig om te bepalen hoe ik het moest aanpakken. Ik ben onderzoek gaan doen naar API fetchen en nog goed gekeken in de github. Maar ik vond het nog steeds lastig om de API uiteindelijk in mijn website te krijgen. 
-
-Het hielp ook niet mee dat mijn tijd in het algemeen de eerste week erg weinig was, door persoonlijke redenenen. Ik had eerst verschillende HTML detail bestanden gemaakt, om te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-<img width="400" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-
-te kijken hoe ik mijn layout eruit wil laten zien.
-
-</details>
-
+=
 ***
 
 ### Bronnen
