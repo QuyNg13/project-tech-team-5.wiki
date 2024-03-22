@@ -243,6 +243,18 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 </details>
 
 
+
+
+
+
+***
+
+
+
+
+
+
+
 # Bronnen
 <details> 
 <summary> Onderzoek Bronnen </summary>
