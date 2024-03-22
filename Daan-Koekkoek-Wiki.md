@@ -44,21 +44,15 @@ Het concept van ons is een spellen vinder
 
 <details>
 <summary> Samenvatting </summary>
-
-
 Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
 
 Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
-
 </details>
+
 
 <details>
 <summary> Reflectie </summary>
-
-Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
-
-Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
-
+Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, het werd goed gekeurd door de docent. Mijn eerste taak die ik kreeg was het onderzoeken van de API en deze te kunnen toepassen in onze features. Wat ik wel lastig vond te realiseren was dat ik relatief "bang" was om achter te lopen in mijn werk. Ik vind coderen erg lastig en ik voelde een beetje druk om mijzelf zoveel mogelijk te bewijzen en nuttig te voelen voor de groep. Maar dat is voor de toekomst om of dat klopt is ja of nee.
 </details>
 
 
@@ -68,8 +62,8 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 
 
-###title: Week 4
-### API
+# **Week 4** 
+### **Start van mijn API**
 
 <details>
 <summary> Samenvatting </summary>
@@ -84,9 +78,27 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 > <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
 > <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
 > <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-
 </details>
 
+<details>
+<summary> Reflectie </summary>
+
+### Wat heb ik geleerd deze week
+* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
+* Het genereren van pagina's met een templating engine en het creëren van views.
+* Het serveren van statische content zoals afbeeldingen en stylesheets.
+* Het instellen van een 404 error voor niet-bestaande pagina's.
+* Het ophalen en tonen van informatie uit een database in een view.
+* Het opslaan van gegevens uit een ingevuld formulier in de database.
+* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+
+### Wat vond ik lastig
+* Het uitvoeren van algemene code.
+* De uitdagingen bij het opslaan van gegevens van formulieren.
+
+### Conclusie
+
+</details>
 
 
 
