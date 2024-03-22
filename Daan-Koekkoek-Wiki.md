@@ -44,8 +44,10 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 * Het omgaan met druk en onzekerheden over coderingsvaardigheden is een uitdaging die ik moet aangaan en overwinnen voor mijn persoonlijke groei.
 </details>
 
-
-
+<details>
+<summary> Feedback sessie </summary>
+### Samenvatting
+</details>
 
 ***
 
@@ -89,7 +91,10 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 * Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
 </details>
 
-
+<details>
+<summary> Feedback sessie </summary>
+### Samenvatting
+</details>
 
 
 
@@ -97,8 +102,7 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 
 
-=
-***
+
 
 ### Bronnen
 <details> 
@@ -129,7 +133,6 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 <details> 
 <summary> Bronnen externe hulp </summary>
-
 </details>
 
 ***
