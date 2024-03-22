@@ -43,7 +43,7 @@ Het concept van ons is een spellen vinder
 ### **Het maken van ons concept**
 
 <details>
-**<summary> Samenvatting </summary>**
+Samenvatting
 
 Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
 
