@@ -41,7 +41,6 @@ Het concept van ons is een spellen vinder
 
 # **Week 3** 
 ### **Het maken van ons concept**
-
 <details>
 <summary> Samenvatting </summary>
 Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
@@ -49,10 +48,19 @@ Na de introducties van mijn groepje, zijn we begonnen met het maken van ons conc
 Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
 </details>
 
-
 <details>
 <summary> Reflectie </summary>
-Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, het werd goed gekeurd door de docent. Mijn eerste taak die ik kreeg was het onderzoeken van de API en deze te kunnen toepassen in onze features. Wat ik wel lastig vond te realiseren was dat ik relatief "bang" was om achter te lopen in mijn werk. Ik vind coderen erg lastig en ik voelde een beetje druk om mijzelf zoveel mogelijk te bewijzen en nuttig te voelen voor de groep. Maar dat is voor de toekomst om of dat klopt is ja of nee.
+### Dingen die ik geleerd heb:
+* Het belang van het ontwikkelen van een passend concept en het verkrijgen van goedkeuring.
+* Het onderzoeken en toepassen van een API in projectfuncties.
+
+### Dingen die lastig waren:
+* Het gevoel van druk om bij te blijven en nuttig te zijn voor de groep.
+* Persoonlijke onzekerheid over mijn coderingsvaardigheden en het omgaan met die druk.
+
+### Conclusies:
+* Het is essentieel om een solide concept te hebben en feedback van docenten te krijgen.
+* Het omgaan met druk en onzekerheden over coderingsvaardigheden is een uitdaging die ik moet aangaan en overwinnen voor mijn persoonlijke groei.
 </details>
 
 
@@ -64,15 +72,14 @@ Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, he
 
 # **Week 4** 
 ### **Start van mijn API**
-
 <details>
 <summary> Samenvatting </summary>
-> Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
+### De API
+Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
-> Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
 
-> Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
-
+Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
 
 > <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
 > <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
@@ -80,9 +87,9 @@ Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, he
 > <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
 </details>
 
+
 <details>
 <summary> Reflectie </summary>
-
 ### Wat heb ik geleerd deze week
 * Hoe een eigen Node.js webserver op te zetten met verschillende routes.
 * Het genereren van pagina's met een templating engine en het creëren van views.
@@ -97,7 +104,8 @@ Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, he
 * De uitdagingen bij het opslaan van gegevens van formulieren.
 
 ### Conclusie
-
+* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
+* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
 </details>
 
 
