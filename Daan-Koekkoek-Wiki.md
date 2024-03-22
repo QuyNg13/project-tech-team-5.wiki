@@ -1,14 +1,3 @@
-<style>
-.green {
-    color: green;
-    font-weight:700;
-    font-size: 30px;
-}
-</style>
-
-<div class="green">
-    Markdown css styles
-</div>
 
 
 ### Project Tech
@@ -50,11 +39,12 @@ Het concept van ons is een spellen vinder
 
 
 
-### **Week 3 (Start van de opdracht)**
-#### **Het concept**
+### **Week 3**
+#### **Het maken van ons concept**
 
 <details>
-<summary> **Samenvatting** </summary>
+**<summary> Samenvatting </summary>**
+
 Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
 
 Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
@@ -86,9 +76,16 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 > <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
 > <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
 
-
-
 </details>
+
+
+
+
+
+
+
+
+
 
 ### Week 5
 
@@ -117,6 +114,15 @@ te kijken hoe ik mijn layout eruit wil laten zien.
 </details>
 
 
+
+
+
+
+
+
+
+
+
 ### Week 6
 
 <details>
@@ -142,6 +148,15 @@ te kijken hoe ik mijn layout eruit wil laten zien.
 te kijken hoe ik mijn layout eruit wil laten zien.
 
 </details>
+
+
+
+
+
+
+
+
+
 
 
 ### Week 7
