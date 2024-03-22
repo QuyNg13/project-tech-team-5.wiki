@@ -143,10 +143,10 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 </details>
 
 
+***
 
 
-
-### Bronnen
+# Bronnen
 <details> 
 <summary> Onderzoek Bronnen </summary>
 
@@ -171,15 +171,10 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 
 </details> 
 
-***
-
-<details> 
-<summary> Bronnen externe hulp </summary>
-</details>
 
 ***
 
-
+# Competenties
 <details> 
 <summary>  Welke Compotenties moet ik aanhouden?  </summary>
 
