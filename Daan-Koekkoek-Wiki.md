@@ -1,8 +1,5 @@
 
-
-### Project Tech
-#### Naam: Daan Koekkoek
-#### Nummer: 500896803
+![Foto voor mijn Markdown](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/2ec73b71-fc4f-458b-9910-b6b563bce281)
 
 ***
 
