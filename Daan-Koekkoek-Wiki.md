@@ -54,8 +54,8 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 
 
-### **Week 4 (Start van de opdracht)**
-#### **API**
+# **Week 4 (Start van de opdracht)**
+## API
 
 <details>
 <summary> Samenvatting </summary>
