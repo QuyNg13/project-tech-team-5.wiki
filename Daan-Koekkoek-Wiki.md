@@ -119,6 +119,7 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 
 <details>
 <summary> Reflectie </summary>
+
 ### Wat heb ik geleerd deze week
 * Hoe een eigen Node.js webserver op te zetten met verschillende routes.
 * Het genereren van pagina's met een templating engine en het creëren van views.
