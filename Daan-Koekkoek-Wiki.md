@@ -31,7 +31,8 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 <details>
 <summary> Reflectie </summary>
-### Dingen die ik geleerd heb:
+
+### Wat heb ik geleerd deze week:
 * Het belang van het ontwikkelen van een passend concept en het verkrijgen van goedkeuring.
 * Het onderzoeken en toepassen van een API in projectfuncties.
 
