@@ -19,6 +19,7 @@ Hoe zorg ik er voor dat het inloggen met de gegevens waarmee je een account aan 
 
 ## Feedback sessie met groepje week 4
 <details>
+
 ### Product verslag: (wat heb je gedaan?)
 Inlog/create user pagina vormgegeven, werkend gemaakt voor op mijn eigen local server. Begin aan de gebruiker aanmaken HTML zodat de rest van het team mijn pagina's kan gebruiken voor het maken van bijpassende servers.
 
@@ -51,6 +52,7 @@ Plus ik begrijp de branches echt totaal niet...
 
 ## Feedback sessie met groepje week 5
 <details>
+
 ### Product verslag: (wat heb je gedaan?)
 
 Deze week heb ik gewerkt aan het maken van de navigatiebalk (nav bar) voor ons project. Ik heb onderzocht welke opties er waren en uiteindelijk besloten om een hamburgermenu te gebruiken. Ik koos hiervoor omdat het handig is voor gebruikers, vooral op kleine schermen, omdat het de navigatie netjes en compact houdt.
@@ -75,6 +77,7 @@ Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde
 
 ## Feedback sessie met groepje week 6
 <details>
+
 ### Product verslag: (wat heb je gedaan?)
 
 ### Proces verslag: (hoe heb je het gedaan?)
