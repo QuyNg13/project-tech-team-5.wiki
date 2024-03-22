@@ -281,6 +281,8 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 * https://www.youtube.com/watch?v=-bt_y4Loofg&ab_channel=Fireship
 * https://github.com/cheatsnake/backend-cheats?tab=readme-ov-file
 * https://medium.com/@ana.ariasgonz/the-big-backend-cheat-sheet-e279f36d43de
+* https://community.anaplan.com/discussion/71083/how-to-match-value-in-list-with-code
+
 
 ### Frontend
 * https://www.youtube.com/watch?v=SBmSRK3feww&ab_channel=SuperSimpleDev
