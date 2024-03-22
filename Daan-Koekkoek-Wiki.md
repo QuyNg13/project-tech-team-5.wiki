@@ -6,29 +6,13 @@
 
 ***
 
-### Inleiding
+# **Mijn Taken** 
 <details> 
-<summary>  Taken per team </summary>
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-</details>
-
-***
-
-### Het concept
-Het concept van ons is een spellen vinder
-
-<details> 
-<summary>  Taken per team </summary>
-:)
+<summary>  Taken samenvatting </summary>
+* Concept bedenken
+* Api
+* Registratie vragen registreren
+* Backend
 </details>
 
 
@@ -66,7 +50,7 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 
 
-
+***
 
 
 
