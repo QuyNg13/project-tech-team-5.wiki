@@ -76,6 +76,7 @@ Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde
 </details>
 
 ## Feedback sessie met groepje week 6
+<details>
 
 ### Product verslag: (wat heb je gedaan?)
 
@@ -99,4 +100,4 @@ Tijdens het maken van zowel de detailpagina als de homepagina heb ik gemerkt dat
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 
 Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en frontend, ondanks dat ik verantwoordelijk ben voor de frontend moet er toch bepaalde data opgehaald worden die ik moet verwerken in mijn code. Hoe kan ik dat het beste aanpakken?
-r
+</details>
