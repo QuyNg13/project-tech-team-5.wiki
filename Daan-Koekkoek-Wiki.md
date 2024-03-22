@@ -145,7 +145,102 @@ In onze eerste projectweek onderzochten we verschillende modules om onze functio
 </details>
 
 
+
+
+
+
 ***
+
+
+
+
+
+# **Week 6** 
+### **API Fetchen**
+<details>
+<summary> Samenvatting Lessen </summary>
+### Leerstof
+In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
+</details>
+
+<details>
+<summary> Samenvatting mijn taak </summary>
+### Verder werken met API
+In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
+</details>
+
+
+
+<details>
+<summary> Reflectie </summary>
+
+### Wat heb ik geleerd deze week
+* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
+* Het genereren van pagina's met een templating engine en het creëren van views.
+* Het serveren van statische content zoals afbeeldingen en stylesheets.
+* Het instellen van een 404 error voor niet-bestaande pagina's.
+* Het ophalen en tonen van informatie uit een database in een view.
+* Het opslaan van gegevens uit een ingevuld formulier in de database.
+* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+
+### Wat vond ik lastig
+* Het uitvoeren van algemene code.
+* De uitdagingen bij het opslaan van gegevens van formulieren.
+
+### Conclusie
+* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
+* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
+</details>
+
+<details>
+<summary> Feedback sessie </summary>
+### Samenvatting
+</details>
+
+
+***
+
+# **Week 7** 
+### **API Fetchen**
+<details>
+<summary> Samenvatting Lessen </summary>
+### Leerstof
+In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
+</details>
+
+<details>
+<summary> Samenvatting mijn taak </summary>
+### Verder werken met API
+In onze eerste projectweek onderzochten we verschillende modules om onze functionaliteit te verbeteren. We leerden hoe we tekst URL-veilig konden maken met "slug", bestandsuploads konden implementeren met "multer", en sessies konden beheren met "express-session". Daarnaast werden we aangemoedigd om andere handige modules te verkennen om ons project verder te verrijken. Deze verkenning opende nieuwe mogelijkheden en verhoogde ons begrip van wat haalbaar was binnen ons project. Het was een waardevolle ervaring die onze functionaliteit verbeterde en ons project naar een hoger niveau tilde.
+</details>
+
+
+
+<details>
+<summary> Reflectie </summary>
+
+### Wat heb ik geleerd deze week
+* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
+* Het genereren van pagina's met een templating engine en het creëren van views.
+* Het serveren van statische content zoals afbeeldingen en stylesheets.
+* Het instellen van een 404 error voor niet-bestaande pagina's.
+* Het ophalen en tonen van informatie uit een database in een view.
+* Het opslaan van gegevens uit een ingevuld formulier in de database.
+* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+
+### Wat vond ik lastig
+* Het uitvoeren van algemene code.
+* De uitdagingen bij het opslaan van gegevens van formulieren.
+
+### Conclusie
+* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
+* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
+</details>
+
+<details>
+<summary> Feedback sessie </summary>
+### Samenvatting
+</details>
 
 
 # Bronnen
