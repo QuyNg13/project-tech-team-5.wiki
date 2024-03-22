@@ -1,13 +1,14 @@
-gulp.task('watch', function() {
-  gulp.watch('*.md', function() {
-    gulp.start('md', 'html');
-  });
+<style>
+.green {
+    color: green;
+    font-weight:700;
+    font-size: 30px;
+}
+</style>
 
-  gulp.watch('*.css', function() {
-    gulp.start('css');
-  });
-});
-
+<div class="green">
+    Markdown css styles
+</div>
 
 
 ### Project Tech
