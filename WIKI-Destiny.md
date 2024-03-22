@@ -65,8 +65,8 @@ Ook heb ik geprobeerd beter te worden met GitHub en branches, iets waar ik eerde
 
 ### Feedback vragen: (vragen over de functionaliteit van je product)
 
-1. Wat vinden jullie van het hamburgermenu voor de navigatiebalk? Denken jullie dat het de gebruikerservaring verbetert?
-2. Hebben jullie nog suggesties om de navigatie of andere delen van het product te verbeteren?
+- Wat vinden jullie van het hamburgermenu voor de navigatiebalk? Denken jullie dat het de gebruikerservaring verbetert?
+- Hebben jullie nog suggesties om de navigatie of andere delen van het product te verbeteren?
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 
