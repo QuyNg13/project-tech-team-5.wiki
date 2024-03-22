@@ -44,6 +44,15 @@ Het concept van ons is een spellen vinder
 
 <details>
 <summary> Samenvatting </summary>
+
+
+Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
+
+Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
+
+</details>
+
+<details>
 <summary> Reflectie </summary>
 
 Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
@@ -59,8 +68,7 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 
 
-
-title: Week 4
+###title: Week 4
 ### API
 
 <details>
