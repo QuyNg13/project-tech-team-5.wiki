@@ -1,5 +1,5 @@
 ## Feedback sessie met groepje week 3
-
+<details>
 ### Product verslag: (wat heb je gedaan?)
 De inlog pagina gemaakt zonder functionaliteit van het inloggen, maar wel met aanmaken van gebruiker met gebruikersnaam en wachtwoord. Layout gemaakt van de wireframes om te kijken wat waar uiteindelijk komt.
 
@@ -11,13 +11,13 @@ Hoe zorg ik er voor dat ik mijn gegevens bij jullie op de server krijg? Wat vind
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 Hoe zorg ik er voor dat het inloggen met de gegevens waarmee je een account aan hebt gemaakt je geen error krijgt, en HOE krijg ik vervolgens jullie server gekoppeld aan mijn code?
-
+</details>
 
 
 
 
 ## Feedback sessie met groepje week 4
-
+<details>
 ### Product verslag: (wat heb je gedaan?)
 Inlog/create user pagina vormgegeven, werkend gemaakt voor op mijn eigen local server. Begin aan de gebruiker aanmaken HTML zodat de rest van het team mijn pagina's kan gebruiken voor het maken van bijpassende servers.
 
@@ -44,20 +44,33 @@ Is de taakverdeling nu goed of zegt Danny dat het compleet anders moet?
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 Wat zouden we kunnen doen als er geen data is voor de zoektermen van de gebruiker, moeten we misschien een functie maken met "bedoel je misschien het volgende?"
 
+Plus ik begrijp de branches echt totaal niet... 
 
+</details>
 
 ## Feedback sessie met groepje week 5
-
+<details>
 ### Product verslag: (wat heb je gedaan?)
+
+Deze week heb ik gewerkt aan het maken van de navigatiebalk (nav bar) voor ons project. Ik heb onderzocht welke opties er waren en uiteindelijk besloten om een hamburgermenu te gebruiken. Ik koos hiervoor omdat het handig is voor gebruikers, vooral op kleine schermen, omdat het de navigatie netjes en compact houdt.
 
 ### Proces verslag: (hoe heb je het gedaan?)
 
+Terwijl ik bezig was met het maken van de nav bar, realiseerde ik me dat ik even moest opfrissen hoe ik dit eerder had gedaan. Dus heb ik wat tijd besteed aan het bekijken van handleidingen, tutorials én mijn eigen werk om alles weer op gang te laten komen en de beste aanpak te vinden. Na lang proberen en een flinke trial en error is het mij uiteindelijk gelukt om het mooi in elkaar te zetten.
+
+Ook heb ik geprobeerd beter te worden met GitHub en branches, iets waar ik eerder wat moeite mee had. Ik heb Quy zijn oren van zijn kop gevraagd en die heeft mij alles duidelijk uitgelegd en laten zien met voorbeelden wat de bedoeling was. Nu begrijp ik beter waarom we de DEV-branch gebruiken bijvoorbeeld en hoe ik Git effectiever kan gebruiken.
+
 ### Feedback vragen: (vragen over de functionaliteit van je product)
+
+1. Wat vinden jullie van het hamburgermenu voor de navigatiebalk? Denken jullie dat het de gebruikerservaring verbetert?
+2. Hebben jullie nog suggesties om de navigatie of andere delen van het product te verbeteren?
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 
+Ik heb gemerkt dat ik nog wat moeite heb met het toevoegen van meer geavanceerde interactie-elementen aan de navigatie. Heeft iemand tips of ervaring met het maken van dynamische elementen voor de navigatiebalk?
 
 
+</details>
 ## Feedback sessie met groepje week 6
 
 ### Product verslag: (wat heb je gedaan?)
