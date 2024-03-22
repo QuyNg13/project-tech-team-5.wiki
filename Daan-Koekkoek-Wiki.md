@@ -39,8 +39,8 @@ Het concept van ons is een spellen vinder
 
 
 
-## **Week 3**
-### **Het maken van ons concept**
+# **Week 3**
+## **Het maken van ons concept**
 
 <details>
 **<summary> Samenvatting </summary>**
