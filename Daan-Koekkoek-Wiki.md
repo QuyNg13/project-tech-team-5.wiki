@@ -67,11 +67,11 @@ Na mijn eerste week hadden we een concept bedacht die bij ons het beste past, he
 
 <details>
 <summary> Samenvatting </summary>
-Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
+> Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
 
-Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+> Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
 
-Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+> Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
 
 
 > <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
