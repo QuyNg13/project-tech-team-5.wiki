@@ -2,53 +2,50 @@
 <details>
 
 ### Product verslag: (wat heb je gedaan?)
-De inlog pagina gemaakt zonder functionaliteit van het inloggen, maar wel met aanmaken van gebruiker met gebruikersnaam en wachtwoord. Layout gemaakt van de wireframes om te kijken wat waar uiteindelijk komt.
+Ik heb de inlogpagina gemaakt zonder de functionaliteit voor inloggen, maar wel met de optie om een gebruikersaccount aan te maken met een gebruikersnaam en wachtwoord. Ook heb ik de lay-out van de wireframes opgezet om te zien waar elk onderdeel uiteindelijk komt te staan.
 
 ### Proces verslag: (hoe heb je het gedaan?)
-Tijdens de lessen heb ik goed gekeken naar wat wij kunnen gebruiken in onze website en waar ik dan een rol kan spelen. Hierbij hebben we vooral gekeken naar de inlog pagina, met inloggen en account aanmaken. Het aanmaken was in 1 keer gelukt maar het inloggen zorgde nog voor enigszins wat problemen en daar heb ik nog veel aan gewerkt deze week. Ook heb ik een layout gemaakt voor hoe we de app moeten gaan vormgeven voor ultieme functionaliteit. Daarnaast heb ik ook de afgelopen dagen/weken gekeken naar de filter pagina, de kennis wat ik hieruit heb opgedaan kan ik gebruiken om de filter pagina te gaan maken voor onze website volgende week. 
+Tijdens de lessen heb ik goed gekeken naar wat we kunnen gebruiken voor onze website en waar ik kan helpen. Vooral de inlogpagina, met inloggen en account aanmaken, was belangrijk. Het aanmaken van accounts ging vlot, maar inloggen gaf wat problemen waar ik aan heb gewerkt. Ik heb ook een lay-out bedacht voor de app om ervoor te zorgen dat alles goed werkt. Daarnaast heb ik de afgelopen tijd gekeken naar de filterpagina, waarbij ik de kennis die ik heb opgedaan wil gebruiken om deze volgende week te maken.
 
 ### Feedback vragen: (vragen over de functionaliteit van je product)
-Hoe zorg ik er voor dat ik mijn gegevens bij jullie op de server krijg? Wat vinden we Van de layout van de wireframes? Klopt ons idee?
+Hoe zorgen we ervoor dat de gegevens correct op de server worden opgeslagen? Wat vinden jullie van de lay-out van de wireframes? Komt ons idee overeen met de verwachtingen?
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
-Hoe zorg ik er voor dat het inloggen met de gegevens waarmee je een account aan hebt gemaakt je geen error krijgt, en HOE krijg ik vervolgens jullie server gekoppeld aan mijn code?
+Hoe voorkom ik foutmeldingen bij het inloggen met de gegevens waarmee je een account hebt aangemaakt? En hoe koppelen we vervolgens onze code aan de server?
 </details>
-
-
 
 
 ## Feedback sessie met groepje week 4
 <details>
 
 ### Product verslag: (wat heb je gedaan?)
-Inlog/create user pagina vormgegeven, werkend gemaakt voor op mijn eigen local server. Begin aan de gebruiker aanmaken HTML zodat de rest van het team mijn pagina's kan gebruiken voor het maken van bijpassende servers.
+Ik heb de inlog-/gebruiker-aanmaakpagina vormgegeven en werkend gemaakt op mijn eigen lokale server. Daarnaast ben ik begonnen met het maken van de HTML-pagina voor het aanmaken van gebruikers, zodat de rest van het team mijn pagina's kan gebruiken om bijpassende servers te maken.
 
-De wireframes aangepast na de feedback van Danny aangepast naar alleen filteren op de games, anders werd het te veel voor de Back-end servers, en wanneer je een game selecteert kan je daar andere gebruikers vinden die dat spel ook leuk vinden. 
+Na feedback van Danny heb ik de wireframes aangepast, waarbij we besloten hebben om het filteren te beperken tot games, om de belasting voor de backend servers te verminderen. Ook heb ik het zo aangepast dat wanneer je een game selecteert, je andere gebruikers kunt vinden die dat spel ook leuk vinden.
 
 ### Proces verslag: (hoe heb je het gedaan?)
-De afgelopen week heb ik gekeken naar hoe ik de website werkend kan laten maken met het inloggen, veel vragen gesteld aan Berry en Danny, uiteindelijk werkt het met het met een goede log functie, voordat ik hier aan begon hadden wij feedback gekregen van Danny over ons idee en de wireframes. Die heb ik aangepast om er voor te zorgen dat het duidelijk wordt wat voor idee wij hebben. Vervolgens hebben we als team besproken wat het doel was van mij en van de rest van het team, omdat we allemaal redelijk vast liepen, daar kwam het volgende uit:
+Afgelopen week heb ik me gericht op het werkend krijgen van de website met het inloggen. Ik heb veel vragen gesteld aan Berry en Danny, en uiteindelijk werkt het nu met een goede login-functie. Voordat ik hieraan begon, hebben we feedback gekregen van Danny over ons idee en de wireframes. Ik heb deze aangepast om ons idee duidelijker te maken. Als team hebben we besproken wat mijn rol is en wat die van de rest van het team is, aangezien we allemaal wat vastliepen. Dit heeft geleid tot de volgende conclusies:
 
-- Ik moet gewoon de HTML pagina's maken voor alles waar ik in charge van ben, en dan gaan we later samen de code van de backendenders toevoegen om ze werkend te maken met de servers. 
-- Ik moet mij focussen op de filters en zoekfuncties en de inlog en account pagina's.
+- Ik moet me richten op het maken van de HTML-pagina's voor alles waar ik verantwoordelijk voor ben, en later zullen we samen de backend-code toevoegen om ze te laten werken met de servers.
+- Mijn focus moet liggen op de filters, zoekfuncties, en de inlog- en accountpagina's.
 
-staat als volgende in de Trello:
-- Registratie pagina maken voor HTML en niet de Javascript
-- Vragen bedenken die nodig zijn voor de registratie
-- HTML pagina maken voor het filteren van games (home)
-
+Dit staat ook als volgende stap in Trello:
+- Registratiepagina maken in HTML en niet in Javascript.
+- Vragen bedenken die nodig zijn voor de registratie.
+- HTML-pagina maken voor het filteren van games (home).
 
 ### Feedback vragen: (vragen over de functionaliteit van je product)
-Zijn de wireframes nu goed opgesteld en duidelijk voor iedereen, incl Danny? Is de inlogpagina duidelijk en moeten we iets aanpassen zodat mensen misschien zich nog beter kunnen verplaatsten tussen alles, ook wil ik weten of er nog een knop moet komen met "doorgaan zonder in te loggen" 
+Zijn de wireframes nu duidelijk opgesteld en begrijpelijk voor iedereen, inclusief Danny? Is de inlogpagina duidelijk en moeten we nog iets aanpassen zodat mensen zich wellicht beter kunnen verplaatsen tussen alles? Ook wil ik weten of er misschien een knop moet komen met "doorgaan zonder in te loggen".
 
-Is de taakverdeling nu goed of zegt Danny dat het compleet anders moet?
-
+Is de taakverdeling nu passend, of denkt Danny dat het compleet anders moet?
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
-Wat zouden we kunnen doen als er geen data is voor de zoektermen van de gebruiker, moeten we misschien een functie maken met "bedoel je misschien het volgende?"
+Wat zouden we kunnen doen als er geen data beschikbaar is voor de zoektermen van de gebruiker? Moeten we wellicht een functie maken met "bedoel je misschien het volgende"?
 
-Plus ik begrijp de branches echt totaal niet... 
-
+Bovendien begrijp ik de branches echt totaal niet...
 </details>
+
+
 
 ## Feedback sessie met groepje week 5
 <details>
