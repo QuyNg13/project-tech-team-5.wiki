@@ -1,3 +1,15 @@
+gulp.task('watch', function() {
+  gulp.watch('*.md', function() {
+    gulp.start('md', 'html');
+  });
+
+  gulp.watch('*.css', function() {
+    gulp.start('css');
+  });
+});
+
+
+
 ### Project Tech
 #### Naam: Daan Koekkoek
 #### Nummer: 500896803
@@ -56,7 +68,7 @@ Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Job
 
 
 
-Title: Week 4
+title: Week 4
 ### API
 
 <details>
