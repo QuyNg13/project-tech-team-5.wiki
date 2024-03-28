@@ -98,3 +98,26 @@ Tijdens het maken van zowel de detailpagina als de homepagina heb ik gemerkt dat
 
 Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en frontend, ondanks dat ik verantwoordelijk ben voor de frontend moet er toch bepaalde data opgehaald worden die ik moet verwerken in mijn code. Hoe kan ik dat het beste aanpakken?
 </details>
+
+
+## Feedback sessie met groepje week 7
+<details>
+
+### Product verslag: (wat heb je gedaan?)
+
+
+### Proces verslag: (hoe heb je het gedaan?)
+
+
+### Feedback vragen: (vragen over de functionaliteit van je product)
+
+
+### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+
+
+</details>
+
+## Verantwoording aan de hand van competenties
+<details>
+
+</details>
