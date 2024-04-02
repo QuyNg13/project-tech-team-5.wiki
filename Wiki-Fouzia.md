@@ -32,7 +32,6 @@ hulpvragen (om hulp vragen bij een bepaald onderwerp)
 # Week 5
 - Hoe voeg je afbeeldingen voor profielen toe aan MongoDB? (Blijkbaar mbv Multer). Hier ga ik later nog naar kijken
 - Hoe gebruik ik een EJS template en wanneer heb ik deze nodig?
-- Wanneer gebruik ik const { ObjectId } = require('mongodb') ?
 
 Ik vind het soms nog wel lastig om te bedenken waar ik moet beginnen en wat ik nodig heb om een detailpagina te maken voor gebruikers. Deze week heb ik gekeken naar hoe ik het profiel van een specifieke gebruiker kan ophalen. Dit is gelukt met de volgende code: 
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/0a22585f-7415-4a2e-8c0b-a0cc527a6e58)
@@ -41,3 +40,13 @@ Ik vind het soms nog wel lastig om te bedenken waar ik moet beginnen en wat ik n
 Ik vraag mij af of het wel handig is om mij te richten op 1 gebruiker en hoe ik het beste verder kan werken. Wat heb ik nodig om iets moois neer te zetten? Voor mijn gevoel begrijp ik niet altijd wat er nodig is. Of is het beter om het dynamisch te maken?
 
 Is het goed om de gebruiker op te uit de database? of kan ik dat beter anders aanpakken? 
+
+Het is gelukt om een specifieke gebruiker op te halen uit de database. 
+
+# Week 6
+Deze week heb ik een route toegevoegd voor het toevoegen van een gebruiker als vriend en is het ook mogelijk een gebruiker op te halen aan de ObjectId die is gekoppeld aan een user in MongoDB. 
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/6565fa30-c193-4d10-8c6d-803389fa732d)
+
+# Week 7
+
+# Week 8
