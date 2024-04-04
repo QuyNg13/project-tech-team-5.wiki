@@ -48,5 +48,6 @@ Deze week heb ik een route toegevoegd voor het toevoegen van een gebruiker als v
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/6565fa30-c193-4d10-8c6d-803389fa732d)
 
 # Week 7
+Deze week heb ik een begin gemaakt met het toevoegen van een gebruiker als vriend. Hiervoor heb ik 
 
 # Week 8
