@@ -276,6 +276,8 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 * https://www.youtube.com/watch?v=ubw2hdQIl4E&ab_channel=ColorCode
 * https://www.youtube.com/watch?v=37vxWr0WgQk&ab_channel=BroCode
 * https://www.youtube.com/watch?v=FN_ffvw_ksE&ab_channel=CodeBushi
+* https://www.reddit.com/r/webdev/comments/13ckm9s/how_to_hide_api_key/ (Advies over API Key hiding)
+* https://stackoverflow.com/questions/65970561/how-to-hide-a-api-key-on-javascript (Advies over API Key hiding)
 
 ### Backend
 * https://www.youtube.com/watch?v=-bt_y4Loofg&ab_channel=Fireship
