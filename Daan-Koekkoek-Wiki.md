@@ -3,13 +3,42 @@
 
 ***
 
-# **Mijn Taken** 
-<details> 
-<summary>  Taken samenvatting </summary>
-* Concept bedenken
-* Api
-* Registratie vragen registreren
-* Backend
+# **Week 3** 
+### **Het maken van ons concept**
+
+<details>
+<summary> Samenvatting </summary>
+
+Ik ben zelf erg slecht in het begrijpen van backendcode en het schrijven van JavaScript-stijl. CSS en HTML zijn gebieden waarin ik veel ervaring heb, maar ik koos ervoor om me te richten op backend om meer te leren over een aspect dat ik lastig vond. Ik nam de rol van backend op me binnen mijn groepje.
+
+Na kennismaking met mijn teamleden zijn we begonnen met het ontwikkelen van ons concept. We brainstormden over welke matching website we wilden maken. Uiteindelijk kozen we voor een "spellen & games" matching site en werkten we aan verschillende opdrachten om ons concept vorm te geven.
+
+Ik begon met het visualiseren van onze doelgroep en het maken van jobstories. Deze jobstories hebben we samen met mijn team doorgenomen om ze zo sterk mogelijk te maken. Vervolgens ben ik doorgegaan met het uitwerken van mijn ideeën voor ons concept en hebben we besproken welke functies we in onze prototypes wilden opnemen.
+
+Daarna heb ik de persona gemaakt voor onze website/concept, waarbij ik informatie heb verzameld uit verschillende bronnen en op basis van mijn eigen ervaringen.
+
+De rest van de eerste week was een kwestie van nieuwe dingen leren tijdens de lessen en deze nieuwe elementen integreren in onze uiteindelijke website. Daarnaast kregen we al een voorproefje van de lange herhaling van de eindbeoordeling van de competenties waarop we uiteindelijk beoordeeld zouden worden. Dit beoordelingskader was nog niet definitief vastgesteld. Dit was voor mij prettig, omdat ik niet heel bedreven ben in JavaScript en backend in het algemeen.
+</details>
+
+
+
+<details>
+<summary> Reflectie </summary>
+
+### Wat heb ik geleerd deze week:
+* Ik heb geleerd hoe ik mijn sterke punten in HTML en CSS kan combineren met het leren van backend en JavaScript-stijl.
+* Het belang van teamwork en het gezamenlijk brainstormen over het concept.
+* Het proces van het maken van doelgroep visualisaties en jobstories om ons concept te versterken.
+* Het belang van iteratief ontwerpen en het bespreken van functies voor onze prototypes.
+
+### Dingen die lastig waren:
+* Het begrijpen van backendcode en JavaScript-stijl was een uitdaging waar ik mee worstelde.
+* Het vinden van een goede balans tussen mijn sterke en zwakke punten en het bijdragen aan het team.
+
+### Conclusies:
+* Door samen te werken met mijn team kon ik mijn zwakke punten aanvullen met hun sterke punten, wat resulteerde in een beter concept.
+* Het is belangrijk om open te zijn over mijn moeilijkheden en om hulp te vragen wanneer dat nodig is.
+* Doorzettingsvermogen en het blijven leren zijn essentieel om te groeien als ontwikkelaar, zelfs als bepaalde aspecten uitdagend zijn.
 </details>
 
 
@@ -17,89 +46,44 @@
 
 ***
 
+# **Week 4** 
+### **Start van mijn API**
 
-
-
-# **Week 3** 
-### **Het maken van ons concept**
 <details>
 <summary> Samenvatting </summary>
-Na de introducties van mijn groepje, zijn we begonnen met het maken van ons concept. We waren bezig met het bedenken van welke matching website we wilde nemen. Uiteindelijk hebben we een "spellen & Games" matching site, waarbij we daarna verschillende opdrachtjes deden die ons concept een beeld geeft. 
 
-Ik ben begonnen met het maken van de doelgroep visualiseren en het maken van Jobstories, deze jobstories heb ik samen met mijn team overlegt om deze zo sterk mogelijk te maken. Daarna was ik verder gegaan met het maken van mijn verbeeldingen in onze concept, overlegt welke functies in onze prototypes erin moeten zitten. 
+### De API
+Mijn focus lag deze week voornamelijk op het opzetten en onderzoeken van het API-gedeelte van de backend van ons project.
+
+Ik begon met het verkennen van verschillende API-codes en hoe ik specifieke API's kon toepassen in een template-indeling. Vervolgens ben ik aan de slag gegaan met het maken van een HTML-bestand waarin ik verschillende codes kon testen voor mijn ontwerp. Hoewel het ophalen van de API-informatie steeds beter ging, stuitte ik op een uitdaging bij het integreren van deze informatie in mijn HTML-template op een efficiënte manier.
+
+Uiteindelijk vond ik een oplossing waarbij ik mijn API-data kon genereren door bepaalde HTML-elementen te definiëren in JavaScript en deze te laten genereren op basis van specifieke API-routes. Dit stelde me in staat om de data te visualiseren en aan te passen volgens onze behoeften.
+
+### Problemen met Localhost3000:
+Ik ondervond moeilijkheden bij het openen van de localhost in mijn browser, wat het testen van backend-functies bemoeilijkte. Na wat onderzoek ontdekte ik dat ik bepaalde commando's in de terminal moest invoeren om de localhost te starten, wat uiteindelijk het probleem oploste. Dit vergde echter herhaalde handelingen elke keer dat ik mijn code aanpaste, wat niet erg efficiënt was.
+
+### Branches
+Tijdens dit project werkte ik voornamelijk met GitHub Desktop om mijn branches op te halen en te mergen. Hoewel dit voor mij goed werkte, merkte ik dat het in het begin lastig was om correct met mijn branches om te gaan en soms de DEV-branch per ongeluk beschadigde. Na wat onderzoek en tutorials te hebben doorgenomen, verbeterde mijn begrip van GitHub Desktop en verminderden dit soort problemen.
+
 </details>
 
 <details>
 <summary> Reflectie </summary>
 
 ### Wat heb ik geleerd deze week:
-* Het belang van het ontwikkelen van een passend concept en het verkrijgen van goedkeuring.
-* Het onderzoeken en toepassen van een API in projectfuncties.
+* Het opzetten en onderzoeken van een eigen Node.js webserver met verschillende routes.
+* Het integreren van een templating engine voor het genereren van pagina's.
+* Het oplossen van problemen bij het opslaan van gegevens van formulieren.
+* Het belang van consistentie bij het werken met branches in GitHub Desktop.
 
-### Dingen die lastig waren:
-* Het gevoel van druk om bij te blijven en nuttig te zijn voor de groep.
-* Persoonlijke onzekerheid over mijn coderingsvaardigheden en het omgaan met die druk.
+### Wat vond ik lastig:
+* Het integreren van API-data in een HTML-template bleek uitdagender dan verwacht.
+* Het omgaan met herhaalde handelingen bij het opstarten van de localhost voor het testen van backend-functies.
 
-### Conclusies:
-* Het is essentieel om een solide concept te hebben en feedback van docenten te krijgen.
-* Het omgaan met druk en onzekerheden over coderingsvaardigheden is een uitdaging die ik moet aangaan en overwinnen voor mijn persoonlijke groei.
+### Conclusie:
+* Door geduldig te blijven en actief te zoeken naar oplossingen kon ik de obstakels overwinnen en mijn kennis en vaardigheden op het gebied van backend-ontwikkeling vergroten.
+* Het is belangrijk om efficiënte workflows te ontwikkelen, zoals het correct gebruik van branches in GitHub Desktop, om tijd en moeite te besparen tijdens het ontwikkelproces.
 </details>
-
-<details>
-<summary> Feedback sessie </summary>
-### Samenvatting
-</details>
-
-***
-
-
-
-# **Week 4** 
-### **Start van mijn API**
-<details>
-<summary> Samenvatting </summary>
-
-### De API
-Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
-
-Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
-
-Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
-
-> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
-> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
-</details>
-
-
-<details>
-<summary> Reflectie </summary>
-
-### Wat heb ik geleerd deze week
-* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
-* Het genereren van pagina's met een templating engine en het creëren van views.
-* Het serveren van statische content zoals afbeeldingen en stylesheets.
-* Het instellen van een 404 error voor niet-bestaande pagina's.
-* Het ophalen en tonen van informatie uit een database in een view.
-* Het opslaan van gegevens uit een ingevuld formulier in de database.
-* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
-
-### Wat vond ik lastig
-* Het uitvoeren van algemene code.
-* De uitdagingen bij het opslaan van gegevens van formulieren.
-
-### Conclusie
-* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
-* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
-</details>
-
-<details>
-<summary> Feedback sessie </summary>
-
-### Samenvatting
-</details>
-
 
 
 
@@ -109,52 +93,51 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 
 # **Week 5** 
-### **Start van mijn API**
+### **API FETCHEN en onderzoeken instellingen aanpassen**
+
 <details>
 <summary> Samenvatting </summary>
 
 ### De API
-Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
+Deze week heb ik me verder beziggehouden met het onderzoeken en implementeren van het ophalen van API-gegevens, en met het verkennen van verschillende methoden om de instellingen aan te passen.
 
-Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+Ik heb veel tijd besteed aan het experimenteren met het ophalen van de API. Na veel trial and error is het me uiteindelijk gelukt om de API correct te fetchen. Ik heb een functie gemaakt die wordt aangeroepen met een event listener, waarna de API wordt opgehaald en de data wordt verwerkt.
 
-Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+Hoewel het ophalen van de API nu werkt, realiseerde ik me dat de manier waarop ik de informatie in mijn HTML plaatste niet ideaal was. Het was moeilijk en niet praktisch om de opgehaalde informatie te stylen. Desondanks was ik blij dat ik de API zonder problemen kon ophalen en wist ik hoe ik het op andere manieren kon toepassen.
 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
-> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+### Algemene taken
+Naast het werken met de API heb ik ook andere taken uitgevoerd voor de website, zoals het vormgeven van elementen en het uitvoeren van meer onderzoek naar de API. Een uitdaging waar ik tegenaan liep, was dat we drie backendontwikkelaars in het team hadden, waardoor ik me soms zorgen maakte dat ik te weinig bijdroeg, vooral omdat ik niet de meest ervaren backendontwikkelaar ben.
+
 </details>
-
 
 <details>
 <summary> Reflectie </summary>
 
 ### Wat heb ik geleerd deze week
-* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
-* Het genereren van pagina's met een templating engine en het creëren van views.
+* Het opzetten van een eigen Node.js webserver met verschillende routes.
+* Het genereren van pagina's met een templating engine en het maken van views.
 * Het serveren van statische content zoals afbeeldingen en stylesheets.
-* Het instellen van een 404 error voor niet-bestaande pagina's.
-* Het ophalen en tonen van informatie uit een database in een view.
+* Het instellen van een 404 errorpagina voor niet-bestaande routes.
+* Het ophalen en weergeven van informatie uit een database.
 * Het opslaan van gegevens uit een ingevuld formulier in de database.
-* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+* Het veilig beheren van inloggegevens voor de database met een .env-bestand.
 
 ### Wat vond ik lastig
-* Het uitvoeren van algemene code.
-* De uitdagingen bij het opslaan van gegevens van formulieren.
+* Het uitvoeren van algemene code was soms een uitdaging.
+* Ik worstelde met het correct opslaan van gegevens van formulieren in de database.
 
 ### Conclusie
-* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
-* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
+* Het is essentieel om de basisprincipes van Node.js en backendontwikkeling te begrijpen voor het bouwen van een goed functionerende webapplicatie.
+* Het omgaan met uitdagingen bij het opslaan en ophalen van gegevens benadrukt het belang van een grondig begrip van databasebeheer.
 </details>
 
-<details>
-<summary> Feedback sessie </summary>
 
-### Samenvatting
-</details>
+
+
+
 
 ***
+
 
 
 
@@ -163,20 +146,20 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 
 # **Week 6** 
 ### **Start van mijn API**
+
 <details>
 <summary> Samenvatting </summary>
 
-### De API
-Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
+### De API INFORMATIE PAGINA
+Deze week heb ik verder gewerkt aan het verkennen van verschillende manieren om API-gegevens op te halen en deze te integreren in onze website. Ik heb veel tijd besteed aan het proberen te begrijpen hoe ik specifieke gamespecifieke informatie kon fetchen en deze kon weergeven op een specifieke pagina.
 
-Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+Ik heb verschillende benaderingen geprobeerd, maar het bleek een uitdagend proces te zijn. Ik heb geprobeerd om de API-informatie op te halen en deze te tonen op een aparte pagina op basis van de game-ID, maar dit bleek niet succesvol te zijn. Ondanks meerdere pogingen bleef ik foutmeldingen krijgen en kon ik het probleem niet oplossen.
 
-Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+Tegen het einde van de week kreeg ik het advies om de API in de backend te verplaatsen voor betere beveiliging. Dit betekende dat ik mijn code moest aanpassen of verwijderen, wat veel tijd kostte.
 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
-> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+### Registreren (Eigenschappen)
+Naast mijn werk aan de API heb ik ook tijd besteed aan het implementeren van registratiefunctionaliteit op onze website. Dit verliep niet zonder problemen, maar na enkele dagen van trial-and-error kon een ander teamlid deze taak overnemen zodat ik me kon concentreren op andere aspecten van het project, zoals het vormgeven van de homepagina en de informatiepagina.
+
 </details>
 
 
@@ -184,88 +167,110 @@ Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar i
 <summary> Reflectie </summary>
 
 ### Wat heb ik geleerd deze week
-* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
-* Het genereren van pagina's met een templating engine en het creëren van views.
-* Het serveren van statische content zoals afbeeldingen en stylesheets.
-* Het instellen van een 404 error voor niet-bestaande pagina's.
-* Het ophalen en tonen van informatie uit een database in een view.
-* Het opslaan van gegevens uit een ingevuld formulier in de database.
-* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+* Het belang van geduld en doorzettingsvermogen bij het oplossen van technische problemen.
+* Het belang van samenwerken en taken kunnen overdragen binnen een team.
 
 ### Wat vond ik lastig
-* Het uitvoeren van algemene code.
-* De uitdagingen bij het opslaan van gegevens van formulieren.
+* Het integreren van complexe API-functionaliteit in onze website bleek een grote uitdaging te zijn.
+* Het omgaan met technische problemen en foutmeldingen vereiste veel doorzettingsvermogen en probleemoplossend vermogen.
 
 ### Conclusie
-* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
-* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
+* Het is belangrijk om realistisch te blijven over de complexiteit van taken en om hulp te vragen wanneer dat nodig is.
+* Het werken aan een project in teamverband biedt mogelijkheden om te leren van anderen en om taken efficiënt te verdelen.
 </details>
 
-<details>
-<summary> Feedback sessie </summary>
 
-### Samenvatting
-</details>
+
+
+
 
 ***
-
-
 
 
 
 
 
 # **Week 7** 
-### **Start van mijn API**
+### **API Homepagina**
+
 <details>
 <summary> Samenvatting </summary>
 
-### De API
-Mijn deel van mijn opdracht was het maken en onderzoeken van het API gedeelte van de backend. Ik ben zelf erg slecht met het begrijpen van backend code & Javascript stijl schrijven. CSS & HTML is iets waar ik zelf veel ervaring heb, maar ik wilde backend kiezen zodat ik meer kennis kon leren in een onderdeel die ik erg lastig vond. 
+### API Homepagina 
+Deze week heb ik me voornamelijk gericht op het afronden van de homepagina van onze website, waarbij ik me bezighield met het laden van verschillende games. Ik heb geprobeerd om mijn eerdere code te gebruiken voor het ophalen van API-gegevens, maar het bleek een uitdaging om meerdere games op te halen in plaats van slechts één specifieke game.
 
-Mijn start was vooral onderzoeken van API codes en hoe je bepaalde API kan toepassen in een template format. Daarna ben ik begonnen met het maken van een HTML bestand waarbij ik verschillende codes kan testen voor mijn ontwerp. Er waren verschillende tutorials die ik keek die verschilellende manieren gebruitk om de API te fetchen, maar mijn probleem ging meer om de API informatie in een template te stoppen. Het fetchen ging steeds beter, maar ik kon nogsteeds niet vinden hoe ik het in mijn html kon zetten als een basis template die de informatie genereert.
+Ik heb een functie gemaakt die meerdere elementen genereert in een container, waardoor we 10 games van de API konden laten zien op de homepagina. Vervolgens heb ik een willekeurig element toegevoegd, zodat er steeds andere games worden weergegeven.
 
-Uiteindelijk heb ik een code gevonden waarbij ik mijn info kon genereren, waar ik achter kwam was dat ik in javascript mijn bepaalde HTML elementen kon stoppen en die laten generen wanneer ik de naam geef van een bepaalde API route. Hierdoor kon ik mijn data genereren, visualiseren & aanpassen. 
+### API linken met pagina's
+Het koppelen van de API-gegevens aan specifieke pagina's bleek een van de moeilijkste taken te zijn deze week. Ik heb veel tijd besteed aan het proberen een verbinding te maken tussen de games op de homepagina en de bijbehorende informatiepagina's. Dit proces verliep echter niet soepel en ik kwam verschillende technische uitdagingen tegen.
 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 10 00" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ad918c1b-76d2-422e-aa77-3a96ae85b526"> 
-> <img width="200" alt="Screenshot 2024-03-12 at 17 27 41" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/5fb67ac0-d2b5-4ca9-b426-de58c34baf3e"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ba7edb15-0cc7-42d8-9c9b-b7e762463b71"> 
-> <img width="200" alt="Screenshot 2024-03-15 at 13 24 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/0b6365fd-557a-4a5c-b1ba-c1ce2d90f5ad">
+Ik heb verschillende benaderingen geprobeerd, maar het lukte me niet om de API-gegevens correct weer te geven op de specifieke informatiepagina's. Uiteindelijk heb ik geprobeerd om hulp te vragen aan een teamlid, maar we waren niet in staat om het probleem op te lossen voordat de week voorbij was.
+
 </details>
-
 
 <details>
 <summary> Reflectie </summary>
 
 ### Wat heb ik geleerd deze week
-* Hoe een eigen Node.js webserver op te zetten met verschillende routes.
-* Het genereren van pagina's met een templating engine en het creëren van views.
-* Het serveren van statische content zoals afbeeldingen en stylesheets.
-* Het instellen van een 404 error voor niet-bestaande pagina's.
-* Het ophalen en tonen van informatie uit een database in een view.
-* Het opslaan van gegevens uit een ingevuld formulier in de database.
-* Het veilig beheren van inloggegevens voor de database met een .env-bestand en het toevoegen ervan aan .gitignore.
+* Het belang van geduld en doorzettingsvermogen bij het oplossen van technische problemen.
+* Het belang van samenwerken en hulp vragen aan teamleden wanneer dat nodig is.
 
 ### Wat vond ik lastig
-* Het uitvoeren van algemene code.
-* De uitdagingen bij het opslaan van gegevens van formulieren.
+* Het integreren van API-gegevens met specifieke pagina's bleek een grote technische uitdaging te zijn.
+* Het omgaan met frustratie en teleurstelling wanneer het niet lukt om een probleem op te lossen.
 
 ### Conclusie
-* Het uitvoeren van algemene code is cruciaal voor het begrijpen en beheren van de functionaliteit van een Node.js webserver.
-* Het omgaan met de uitdagingen bij het opslaan van formuliergegevens benadrukt het belang van grondige kennis en vaardigheden in databasemanagement voor een soepel functionerende webapplicatie.
+* Het is essentieel om realistisch te blijven over de complexiteit van taken en om geduldig te blijven bij technische uitdagingen.
+* Het belang van samenwerking binnen het team en het vragen om hulp wanneer dat nodig is, mag niet worden onderschat.
 </details>
 
-<details>
-<summary> Feedback sessie </summary>
 
-### Samenvatting
-</details>
+
+
+
+
 
 ***
 
 
 
+# **Week 8 (Afronding)** 
+### **Afronding**
 
+<details>
+<summary> Samenvatting </summary>
+
+### Afronden API pagina's
+In deze laatste week heb ik mij voornamelijk gericht op het afronden van de API-functionaliteit op onze website. Ik heb mijn uiterste best gedaan om de homepagina volledig operationeel te maken, waarbij verschillende games werden weergegeven en gebruikers toegang hadden tot gedetailleerde informatiepagina's voor elke game.
+
+Na veel inspanning slaagde ik er eindelijk in om de API correct te integreren, zodat gebruikers door te klikken op een specifieke game op de homepagina naar de bijbehorende informatiepagina konden gaan. Hoewel dit proces veel tijd en moeite kostte, was ik uiteindelijk zeer tevreden met het resultaat.
+
+### Afronden Registratiefunctionaliteit
+Daarnaast heb ik ook de registratiefunctionaliteit van onze website afgerond. Ondanks enkele hindernissen en uitdagingen kon ik deze taak succesvol voltooien, zij het met de hulp van een ander teamlid. Hierdoor konden gebruikers zich registreren op onze website en profiteren van alle functionaliteiten die we hebben ontwikkeld.
+
+### Laatste Aanpassingen en Documentatie
+Tot slot heb ik mijn tijd besteed aan het maken van de laatste aanpassingen aan de website, het oplossen van eventuele fouten en het documenteren van ons werk voor toekomstig gebruik. Het was belangrijk om ervoor te zorgen dat alles klaar was voor de uiteindelijke oplevering en evaluatie.
+
+</details>
+
+<details>
+<summary> Reflectie </summary>
+
+### Wat heb ik geleerd deze week
+* Het belang van doorzettingsvermogen en volharding bij het afronden van een project.
+* Het belang van nauwkeurigheid en aandacht voor detail bij het afronden van taken.
+
+### Wat vond ik lastig
+* Het omgaan met tijdsdruk en het afronden van taken binnen een strak schema.
+* Het ervoor zorgen dat alle functionaliteiten correct werkten en dat er geen fouten meer waren.
+
+### Conclusie
+* Het afronden van een project vereist toewijding en vastberadenheid, zelfs als zich problemen voordoen.
+* Het is belangrijk om de tijd te nemen om taken grondig af te ronden en ervoor te zorgen dat alle functionaliteiten correct werken voordat het project wordt opgeleverd.
+</details>
+
+
+---
 
 # Bronnen
 <details> 
