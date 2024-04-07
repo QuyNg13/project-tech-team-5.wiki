@@ -59,11 +59,24 @@ Ik begon met het verkennen van verschillende API-codes en hoe ik specifieke API'
 
 Uiteindelijk vond ik een oplossing waarbij ik mijn API-data kon genereren door bepaalde HTML-elementen te definiëren in JavaScript en deze te laten genereren op basis van specifieke API-routes. Dit stelde me in staat om de data te visualiseren en aan te passen volgens onze behoeften.
 
+<img width="370" alt="Screenshot 2024-03-17 at 14 36 26" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/c2f9eae8-18d7-453e-9d92-9da6c9355769">
+
+<img width="605" alt="Screenshot 2024-03-15 at 13 24 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/687a58e4-b53e-4b8d-83ac-b93919eef254">
+
+<img width="356" alt="Screenshot 2024-03-17 at 14 22 21" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/6871754d-71dd-4fc6-899a-d3a3c9ec70d4">
+
+<img width="466" alt="Screenshot 2024-03-18 at 16 20 35" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/3734bbf5-adc0-4cd1-b444-616c2d41e5a1">
+
+<img width="1276" alt="Screenshot 2024-04-01 at 23 19 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/cc021466-22e1-420d-baa1-397b00aa91c9">
+
 ### Problemen met Localhost3000:
 Ik ondervond moeilijkheden bij het openen van de localhost in mijn browser, wat het testen van backend-functies bemoeilijkte. Na wat onderzoek ontdekte ik dat ik bepaalde commando's in de terminal moest invoeren om de localhost te starten, wat uiteindelijk het probleem oploste. Dit vergde echter herhaalde handelingen elke keer dat ik mijn code aanpaste, wat niet erg efficiënt was.
+<img width="1293" alt="Screenshot 2024-03-11 at 15 58 50" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/8c3cda2f-2342-4bdf-bc2a-d395e0ff5a71">
+
 
 ### Branches
 Tijdens dit project werkte ik voornamelijk met GitHub Desktop om mijn branches op te halen en te mergen. Hoewel dit voor mij goed werkte, merkte ik dat het in het begin lastig was om correct met mijn branches om te gaan en soms de DEV-branch per ongeluk beschadigde. Na wat onderzoek en tutorials te hebben doorgenomen, verbeterde mijn begrip van GitHub Desktop en verminderden dit soort problemen.
+<img width="1293" alt="Screenshot 2024-03-11 at 15 58 50" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/73b96af2-6706-4216-a831-2a10d365fa44">
 
 </details>
 
@@ -108,7 +121,18 @@ Hoewel het ophalen van de API nu werkt, realiseerde ik me dat de manier waarop i
 ### Algemene taken
 Naast het werken met de API heb ik ook andere taken uitgevoerd voor de website, zoals het vormgeven van elementen en het uitvoeren van meer onderzoek naar de API. Een uitdaging waar ik tegenaan liep, was dat we drie backendontwikkelaars in het team hadden, waardoor ik me soms zorgen maakte dat ik te weinig bijdroeg, vooral omdat ik niet de meest ervaren backendontwikkelaar ben.
 
+### Registratie vragen code
+![Screenshot 2024-03-07 at 14 48 20](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/907910c6-3879-4f73-aa46-b2b5537201a3)
+
+<img width="372" alt="Screenshot 2024-03-22 at 12 42 24" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/e5b3f273-9a22-44db-8c42-9d14ca6056bd">
+
+![Screenshot 2024-03-25 at 17 40 10](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/33592624-be06-49e6-8be2-52c3a4d3c0a8)
+
+
+
+
 </details>
+
 
 <details>
 <summary> Reflectie </summary>
@@ -148,6 +172,8 @@ Naast het werken met de API heb ik ook andere taken uitgevoerd voor de website, 
 ### **Start van mijn API**
 
 <details>
+
+
 <summary> Samenvatting </summary>
 
 ### De API INFORMATIE PAGINA
@@ -160,7 +186,13 @@ Tegen het einde van de week kreeg ik het advies om de API in de backend te verpl
 ### Registreren (Eigenschappen)
 Naast mijn werk aan de API heb ik ook tijd besteed aan het implementeren van registratiefunctionaliteit op onze website. Dit verliep niet zonder problemen, maar na enkele dagen van trial-and-error kon een ander teamlid deze taak overnemen zodat ik me kon concentreren op andere aspecten van het project, zoals het vormgeven van de homepagina en de informatiepagina.
 
+![Screenshot 2024-03-25 at 17 40 10](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/37d14652-75ef-4e1d-a90a-84c4530c838d)
+
+
+
+
 </details>
+
 
 
 <details>
@@ -200,6 +232,16 @@ Naast mijn werk aan de API heb ik ook tijd besteed aan het implementeren van reg
 Deze week heb ik me voornamelijk gericht op het afronden van de homepagina van onze website, waarbij ik me bezighield met het laden van verschillende games. Ik heb geprobeerd om mijn eerdere code te gebruiken voor het ophalen van API-gegevens, maar het bleek een uitdaging om meerdere games op te halen in plaats van slechts één specifieke game.
 
 Ik heb een functie gemaakt die meerdere elementen genereert in een container, waardoor we 10 games van de API konden laten zien op de homepagina. Vervolgens heb ik een willekeurig element toegevoegd, zodat er steeds andere games worden weergegeven.
+<img width="641" alt="Screenshot 2024-04-01 at 23 18 48" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/4803b4ff-488c-453d-b3ee-44c443322f08">
+<img width="1276" alt="Screenshot 2024-04-01 at 23 19 17" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/01fe4e72-7a44-44bf-a272-40fb5b6c0d2f">
+<img width="1328" alt="Screenshot 2024-04-02 at 11 57 27" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/303da96d-bbac-4884-8a08-cde365e50396">
+<img width="554" alt="Screenshot 2024-04-02 at 12 58 27" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/8dd3d2e5-f8e3-430d-8a6e-6fc08fa310e7">
+<img width="663" alt="Screenshot 2024-04-04 at 23 52 27" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/4394efc0-0509-49a9-8525-e3b7c896e1a0">
+<img width="367" alt="Screenshot 2024-04-05 at 11 02 15" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/7fb5a9a7-df2d-4769-bfe7-0f8c7bd32a5e">
+<img width="651" alt="Screenshot 2024-04-05 at 11 02 18" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/3162f021-5ce0-486b-ba27-a8eb30b151c1">
+<img width="432" alt="Screenshot 2024-04-05 at 11 35 11" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/b158f7ea-f361-4593-a65c-b3b885f5be6c">
+![Screenshot 2024-04-06 at 12 56 16](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/912fccb9-4f31-4e1b-b74c-a5d43ecacc60)
+![Screenshot 2024-04-06 at 12 56 23](https://github.com/QuyNg13/project-tech-team-5/assets/151542447/d13501cc-56b4-45b1-8be8-f5fc0d2a836f)
 
 ### API linken met pagina's
 Het koppelen van de API-gegevens aan specifieke pagina's bleek een van de moeilijkste taken te zijn deze week. Ik heb veel tijd besteed aan het proberen een verbinding te maken tussen de games op de homepagina en de bijbehorende informatiepagina's. Dit proces verliep echter niet soepel en ik kwam verschillende technische uitdagingen tegen.
@@ -250,6 +292,15 @@ Daarnaast heb ik ook de registratiefunctionaliteit van onze website afgerond. On
 
 ### Laatste Aanpassingen en Documentatie
 Tot slot heb ik mijn tijd besteed aan het maken van de laatste aanpassingen aan de website, het oplossen van eventuele fouten en het documenteren van ons werk voor toekomstig gebruik. Het was belangrijk om ervoor te zorgen dat alles klaar was voor de uiteindelijke oplevering en evaluatie.
+
+### Gehele proces van API fetchen
+<img width="378" alt="Screenshot 2024-04-07 at 12 19 10" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/a526659e-aaef-4ecd-a3d4-5c19d78218b0">
+<img width="350" alt="Screenshot 2024-04-07 at 12 32 30" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/d25f95f1-317e-4d84-9e74-1ec20e676a98">
+<img width="326" alt="Screenshot 2024-04-07 at 12 50 34" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/ecc6070f-12ed-4743-8ac1-62dcfd63b78c">
+<img width="324" alt="Screenshot 2024-04-07 at 13 03 49" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/4d38c19a-2c80-4d82-a97d-5fcb05e8d71e">
+<img width="334" alt="Screenshot 2024-04-07 at 13 24 44" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/4e8ff580-759a-47d8-a849-03f20da47fc3">
+<img width="316" alt="Screenshot 2024-04-07 at 13 36 18" src="https://github.com/QuyNg13/project-tech-team-5/assets/151542447/689be274-bddb-4393-a2c1-2bf8fe76187a">
+
 
 </details>
 
