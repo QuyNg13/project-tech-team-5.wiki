@@ -39,7 +39,7 @@ Hoe kunnen wij effectief samenwerken in GitHub. Hoe moeten wij daarmee omgaan?
 Ik heb deze week van het registreren en inloggen 2 apparte pagina's gemaakt zodat de gebruiker makkelijker tussen de 2 functies kan navigeren. deze week heb ik er ook voor gezprgd dat de gebruiker foutmeldingen krijgt wanneer er iets fout gaat tijdens het inloggen om duidelijke feedback te geven aan de gebruiker.
 
 ## Process
-Ik heb er voor gezprgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgd voor een duidelijk onboarding process.
+Ik heb er voor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgd voor een duidelijk onboarding process.
 
 
 ## Feedbackvragen
