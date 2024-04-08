@@ -70,4 +70,6 @@ Ik wou graag dat het formulier bestond uit meerder pagina's waar de gebruiker do
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/84a0f98f-f6a8-412e-acd0-b54512663971)
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/8c2fd915-450e-4618-93b6-0ea48b368743)
 
+Ik heb dit gedaan omdat ik merkte dat het heel veel vragen zijn en op het eerste gezicht de gebruiker niet zou aantrekken om hem in te vullen.
+
 
