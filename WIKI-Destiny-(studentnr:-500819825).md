@@ -155,5 +155,11 @@ Waarom wilt mijn Javascript bestand niet werken als ze samen staan, maar wel als
 
 ## Verantwoording aan de hand van competenties
 <details>
+<img width="907" alt="Scherm­afbeelding 2024-04-08 om 03 48 47" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/fac8106e-1bd9-4310-964d-0800a2ae6645">
+<img width="909" alt="Scherm­afbeelding 2024-04-08 om 03 48 56" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/5a2bdf0a-b1ac-4b5f-89bf-521a76ffced4">
+<img width="909" alt="Scherm­afbeelding 2024-04-08 om 03 49 04" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/1b0a4239-5802-4d01-87c5-f95207cd6615">
+<img width="906" alt="Scherm­afbeelding 2024-04-08 om 03 49 11" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/c7d095f5-1c53-46b1-af84-5f8fb709e4e5">
+<img width="910" alt="Scherm­afbeelding 2024-04-08 om 03 49 19" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/cf653506-c243-4f25-baaf-9f91922d7b7f">
+<img width="908" alt="Scherm­afbeelding 2024-04-08 om 03 49 26" src="https://github.com/QuyNg13/project-tech-team-5/assets/144113791/2ee5e1ec-e877-47d5-9c8d-19be82f0c229">
 
 </details>
