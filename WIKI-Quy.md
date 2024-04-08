@@ -83,12 +83,14 @@ Gebruikers kunnen een profielfoto opslaan op de server door middel van Multer. v
 
 ###favoriete games
 Onderaan de detailpagina van een game staat een lijst met mensen die dat spel als favoriete game hebben ingesteld op hun profiel. hier staat de gebruikersnaam en profielfoto in. vanaf hier kan je dus naar iemands profiel en hem/haar een vriendschapsverzoek sturen. 
+
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/507f71f3-3af0-46d0-8353-4bdc5593b5b6)
 
 
 ## Process
 ###profielfoto
 Ik wil graag dat gebruikers een profielfoto kunnen instellen zodat we die kunnen laten zien bij onder andere de vriendenlijst en de detailpagina waar profielen gevonden kunnen worden. Het geeft de mogelijkheid voor gebruikers om zichzelf een soort identiteit te geven door middel van de profielfoto.
+
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/dc883d67-3814-4c71-a0b1-36ec483e983b)
 
 
