@@ -41,7 +41,7 @@ Ik heb deze week van het registreren en inloggen twee aparte pagina's gemaakt zo
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/52a1c74b-b73d-412c-b49f-2bd20ca0573f)
 
 ## Process
-Ik heb ervoor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgt voor een duidelijk onboardingproces. Ik heb er hierbij ook voor gezorgd dat het wachtwoord van de gebruiker gehashed opgeslagen word in de database door middel van bcrypt.
+Ik heb ervoor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgt voor een duidelijk onboardingproces. Ik heb er hierbij ook voor gezorgd dat het wachtwoord van de gebruiker gehashed opgeslagen word in de database door middel van bcrypt. Ik heb deze week ook eslint geïnstalleerd om mijn code gedurende dit project netjes te houden.
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/acaf9971-5c11-4b2b-8515-b1434c40e9c2)
 
 ## Feedbackvragen
