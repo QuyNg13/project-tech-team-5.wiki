@@ -100,9 +100,8 @@ Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en fr
 </details>
 
 
-Excuses voor het misverstand. Hier is de feedbacksessie met de competenties opgenomen:
-
 ## Feedback sessie met groepje week 7
+
 <details>
 
 ### Product verslag: (wat heb je gedaan?)
