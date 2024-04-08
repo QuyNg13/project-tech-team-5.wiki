@@ -97,10 +97,35 @@ Ik wil graag dat gebruikers een profielfoto kunnen instellen zodat we die kunnen
 
 
 ###favoriete games
-door een lijst te hebben van mensen die het spel als favoriete game hebben kan een gebruiken op basis van een spel dat hij opzoekt nieuwe mensen vinden die dat spel regelmatig spelen. Wij vonden het belangrijk dat mensen snel hun eigen soort mensen konden opzoeken binnen onze site.
+door een lijst te hebben van mensen die het spel als favoriete game hebben kan een gebruiken op basis van een spel dat hij opzoekt nieuwe mensen vinden die dat spel regelmatig spelen. Wij vonden het belangrijk dat mensen snel hun eigen soort mensen konden opzoeken binnen onze site. Wat ik wel graag zou willen maar helaas niet is gelukt is om het ook mogelijk te maken om van een gebruikersprofiel naar de detailpagina te gaan van hun favoriete game.
 
 ## Feedbackvragen
 Is er een betere manier om de profielfoto's op te slaan? Is de mappen structuur die ik heb gebruikt onnodig?
+
+## Hulpvragen
+Hoe kan ik voor elke game die een gebruiker op zij profiel heeft een link maken die naar de juiste bestemming gaat?
+</details>
+
+# Week 8
+<details>
+
+## Concept
+Deze week heb ik een scherm gemaakt een gebruiker zijn eigen gegevens kan aanpassen door middel van een form. Deze lijkt erg op het form dat word gebruikt bij en registreren maar wordt niet weergegeven op meerdere pagina's. ook zijn alle velden all ingevuld met de informatie dat in de database staat. Hierdoor hoeft de gebruiker niet handmatig elk veld in te vullen. ook heb ik de "required" tag bij een aantal vragen weggelaten aangezien die niet automatisch gevuld konden worden. Dit kwam door dat het select opties waren die werden opgehaald uit een API. 
+
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/a3125f53-3199-4596-9565-1a86075a70e3)
+
+
+## Process
+Ik heb ervoor gekozen om dit form in zijn geheel op het scherm te doen omdat de gebruiker hier waarschijnlijk alleen heen zou gaan om misschien 1 of 2 aanpassingen te doen. De gebruiker komt hier niet om het registratieproces opnieuw te doorlopen. 
+
+Ook hier heb ik dezelfde zoekmachine ingebouwd om favoriete games toe te voegen. Het nadeel is alleen dat de favoriete games niet wordt aangevuld maar word overschreven. Door tijdnood heb ik het gelaten zoals het nu is. Ik zou hier later graag naar terug willen kijken.
+
+aangezien niet alle vragen de "required" tag hebben is het mogelijk om een leeg veld te hebben in het form dat naar de database verstuurd wordt. Dit is niet de bedoeling. Ik heb het daarom zo gemaakt dat data alleen word verzonden als er iets ingevuld staat in een veld.
+
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/80429193-b3f6-46f4-9dfa-37e05346817c)
+
+## Feedbackvragen
+
 
 ## Hulpvragen
 
