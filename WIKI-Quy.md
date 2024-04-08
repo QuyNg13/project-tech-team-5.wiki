@@ -72,6 +72,8 @@ Ik wou graag dat het formulier bestond uit meerder pagina's waar de gebruiker do
 
 Ik heb dit gedaan omdat ik merkte dat het heel veel vragen zijn en op het eerste gezicht de gebruiker niet zou aantrekken om hem in te vullen.
 
+</details>
+
 # Week 7
 <details>
 
