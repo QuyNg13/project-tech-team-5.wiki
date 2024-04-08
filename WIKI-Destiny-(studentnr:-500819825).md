@@ -121,6 +121,7 @@ Ik heb geen specifieke vragen over de functionaliteit van mijn product op dit mo
 Ik heb momenteel geen specifieke hulp nodig, maar ik zal het laten weten als dat verandert.
 
 </details>
+
 ## Feedback sessie met groepje week 8
 <details>
 
