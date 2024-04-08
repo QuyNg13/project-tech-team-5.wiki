@@ -39,7 +39,7 @@ Ik heb deze week van het registreren en inloggen twee aparte pagina's gemaakt zo
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/52a1c74b-b73d-412c-b49f-2bd20ca0573f)
 
 ## Process
-Ik heb ervoor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgt voor een duidelijk onboardingproces.
+Ik heb ervoor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgt voor een duidelijk onboardingproces. Ik heb er hierbij ook voor gezorgd dat het wachtwoord van de gebruiker gehashed opgeslagen word in de database door middel van bcrypt.
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/acaf9971-5c11-4b2b-8515-b1434c40e9c2)
 
 ## Feedbackvragen
@@ -53,15 +53,19 @@ Zijn er suggesties voor aanvullende functies die de gebruikerservaring kunnen ve
 <details>
 
 ## Concept
-Ik heb deze week van het registreren en inloggen twee aparte pagina's gemaakt zodat de gebruiker makkelijker tussen de twee functies kan navigeren. Deze week heb ik er ook voor gezorgd dat de gebruiker foutmeldingen krijgt wanneer er iets fout gaat tijdens het inloggen om duidelijke feedback te geven aan de gebruiker.
+Deze week heb ik besteed aan het maken van het formulier waar een nieuwe gebruiker benodigde informatie in moet vullen. Dit formulier bestaat uit meerdere pagina's. de antwoorden worden opgeslagen in de database om vervolgens op te halen wanneer dat nodig is.
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/c849dd73-2251-4e2f-a0a4-8e0db0b3df00)
+
+Ik heb bij de vraag waarbij de gebruiker zijn favoriete games kan toevoegen een veld toegevoegd waar de gebruiker zijn game kan opzoeken met een soort zoekmachine. Ik heb ervoor gezorgd dat de waarde van het invoerveld word opgezocht in de RAWG-API en de hoogste resultaten geeft als optie. De gebruiker kan vervolgens op een van de resultaten drukken om hem te selecteren. de gebruiker kan hem ook weer verwijderen door op de verwijderknop te drukken.
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/1a740801-1591-4f1e-ae44-6636dd21be43)
+
+zodra alle vragen zijn antwoord word de gebruiker ingelogd en verstuurd naar de homepagina.
+
+
 
 ## Process
-Ik heb ervoor gezorgd dat bij het inloggen de gebruiker automatisch wordt doorverwezen naar de homepagina na succesvolle authenticatie. Voor nieuwe gebruikers heb ik een stroom opgezet waarbij ze na registratie direct naar een pagina worden geleid waar ze hun profiel kunnen afronden. Dit zorgt voor een duidelijk onboardingproces.
+Ik wou graag dat het formulier bestond uit meerder pagina's waar de gebruiker doorheen gaat zodat de gebruiker niet alle vragen in één keer op het scherm krijgt. Ik heb dit gedaan door het formulier op te delen in secties en bij te houden in welke sectie de gebruiker zit door middel van een verborgen invoerveld.
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/84a0f98f-f6a8-412e-acd0-b54512663971)
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/8c2fd915-450e-4618-93b6-0ea48b368743)
 
-## Feedbackvragen
-Zijn de stappen voor inloggen en registreren intuïtief genoeg voor de gebruiker? Zijn de foutmeldingen duidelijk en behulpzaam voor de gebruiker?
-
-## Hulpvragen
-Zijn er suggesties voor aanvullende functies die de gebruikerservaring kunnen verbeteren tijdens het inloggen en registreren?
-</details>
 
