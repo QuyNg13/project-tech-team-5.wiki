@@ -57,7 +57,7 @@ Deze week heb ik besteed aan het maken van het formulier waar een nieuwe gebruik
 
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/c849dd73-2251-4e2f-a0a4-8e0db0b3df00)
 
-Ik heb bij de vraag waarbij de gebruiker zijn favoriete games kan toevoegen een veld toegevoegd waar de gebruiker zijn game kan opzoeken met een soort zoekmachine. Ik heb ervoor gezorgd dat de waarde van het invoerveld word opgezocht in de RAWG-API en de hoogste resultaten geeft als optie. De gebruiker kan vervolgens op een van de resultaten drukken om hem te selecteren. de gebruiker kan hem ook weer verwijderen door op de verwijderknop te drukken.
+Ik heb bij de vraag waarbij de gebruiker zijn favoriete games kan toevoegen een veld toegevoegd waar de gebruiker zijn game kan opzoeken met een soort zoekmachine. Ik heb ervoor gezorgd dat de waarde van het invoerveld word opgezocht in de RAWG-API en de hoogste resultaten geeft als optie. De gebruiker kan vervolgens op een van de resultaten drukken om hem te selecteren. de gebruiker kan hem ook weer verwijderen door op de verwijderknop te drukken. Ik heb deze API gekozen omdat hij heel veel games bevat, dat is ideaal voor een zoekmachine. Ook kan ik eigenschappen ophalen van de game die relevant zijn voor onze website.
 
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/1a740801-1591-4f1e-ae44-6636dd21be43)
 
@@ -71,5 +71,35 @@ Ik wou graag dat het formulier bestond uit meerder pagina's waar de gebruiker do
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/8c2fd915-450e-4618-93b6-0ea48b368743)
 
 Ik heb dit gedaan omdat ik merkte dat het heel veel vragen zijn en op het eerste gezicht de gebruiker niet zou aantrekken om hem in te vullen.
+
+# Week 7
+<details>
+
+## Concept
+
+###profielfoto
+Gebruikers kunnen een profielfoto opslaan op de server door middel van Multer. voor elke gebruiker word een map aangemaakt met zijn eigen id als naam, in die map komt dan de profielfoto terecht van de desbetreffende gebruiker. Ik heb dit gedaan zodat ik de foto makkelijk ophalen wanneer ik van specifieke gebruikers hun profielfoto nodig heb.
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/1c89a724-1a21-404f-b47b-fcef2e56e40e)
+
+###favoriete games
+Onderaan de detailpagina van een game staat een lijst met mensen die dat spel als favoriete game hebben ingesteld op hun profiel. hier staat de gebruikersnaam en profielfoto in. vanaf hier kan je dus naar iemands profiel en hem/haar een vriendschapsverzoek sturen. 
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/507f71f3-3af0-46d0-8353-4bdc5593b5b6)
+
+
+## Process
+###profielfoto
+Ik wil graag dat gebruikers een profielfoto kunnen instellen zodat we die kunnen laten zien bij onder andere de vriendenlijst en de detailpagina waar profielen gevonden kunnen worden. Het geeft de mogelijkheid voor gebruikers om zichzelf een soort identiteit te geven door middel van de profielfoto.
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/dc883d67-3814-4c71-a0b1-36ec483e983b)
+
+
+###favoriete games
+door een lijst te hebben van mensen die het spel als favoriete game hebben kan een gebruiken op basis van een spel dat hij opzoekt nieuwe mensen vinden die dat spel regelmatig spelen. Wij vonden het belangrijk dat mensen snel hun eigen soort mensen konden opzoeken binnen onze site.
+
+## Feedbackvragen
+Is er een betere manier om de profielfoto's op te slaan? Is de mappen structuur die ik heb gebruikt onnodig?
+
+## Hulpvragen
+
+</details>
 
 
