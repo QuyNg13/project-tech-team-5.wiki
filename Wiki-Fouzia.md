@@ -9,13 +9,13 @@ Deze week heb ik geprobeerd de API van Ivo op te halen, tot nu toe is dat nog ni
 - Proberen te hotspotten
 - Ik heb ook gekeken of ik de gegevens juist had ingevoerd, maar ook dat leek allemaal te kloppen.
 
-Al met al geen idee hoe ik dit kan verhelpen en wat ik in het vervolg anders kan doen. 
+Geen idee hoe ik dit kan verhelpen en wat ik in het vervolg anders kan doen. 
 
 ### Hulpvragen
 - Waarom lukt het mij niet om de API van Ivo op te halen?
 
 # Week 4 
-##Aanmaken databasen en samenwerken in Github
+## Aanmaken databasen en samenwerken in Github
 ### Proces
 Deze heb ik mij verdiept in hoe ik zelf een database kan aanmaken in MongoDB. Ik heb nu vooral de focus gelegd op het begrijpen van MongoDB en wat het doet. Ik heb in het registratieformulier dat ik had gemaakt voor het eerst een gebruiker toegevoegd. Net heb ik bij mijn team aangegeven dat ik graag wat meer duidelijkheid zou willen in de taken omdat het mij nu niet duidelijk is wie wat doet en welke data wij nodig hebben. Als team gaan wij op vrijdag bespreken
 
@@ -43,7 +43,7 @@ Het is gelukt om een specifieke gebruiker op te halen uit de database.
 ### Hulpvragen
 - Hoe zorg ik ervoor dat gebruikersprofielen dynamisch worden opgehaald?
 
-### Feedback
+### Feedbackvragen
 - Wat willen we als team? Dat er een specifieke gebruiker wordt opgehaald of dat het dynamisch opgehaald wordt?
 
 # Week 6
