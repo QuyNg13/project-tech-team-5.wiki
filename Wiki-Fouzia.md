@@ -81,15 +81,15 @@ De allerlaatste feature waar ik aan moest werken en ook meteen degene waar ik he
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/112877092/69382999-75a4-48f4-9967-7b4a6bc38b57)
 
 # Bronnen
-https://www.mongodb.com/docs/manual/reference/operator/update/push/
-https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/
-https://www.mongodb.com/docs/manual/reference/method/db.collection.findOne/
-https://www.mongodb.com/docs/manual/reference/method/db.collection.findOneAndUpdate/
-https://www.mongodb.com/docs/manual/reference/operator/update/addToSet/
-https://expressjs.com/en/resources/middleware/session.html
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/toString
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex
-ChatGPT
+* https://www.mongodb.com/docs/manual/reference/operator/update/push/
+* https://www.mongodb.com/docs/manual/reference/method/db.collection.updateOne/
+* https://www.mongodb.com/docs/manual/reference/method/db.collection.findOne/
+* https://www.mongodb.com/docs/manual/reference/method/db.collection.findOneAndUpdate/
+* https://www.mongodb.com/docs/manual/reference/operator/update/addToSet/
+* https://expressjs.com/en/resources/middleware/session.html
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/toString
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex
+* ChatGPT
 
 
