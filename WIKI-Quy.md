@@ -35,6 +35,8 @@ Hoe kunnen wij effectief samenwerken in GitHub? Hoe moeten wij daarmee omgaan?
 
 ## Concept
 Ik heb deze week van het registreren en inloggen twee aparte pagina's gemaakt zodat de gebruiker makkelijker tussen de twee functies kan navigeren. Deze week heb ik er ook voor gezorgd dat de gebruiker foutmeldingen krijgt wanneer er iets fout gaat tijdens het inloggen om duidelijke feedback te geven aan de gebruiker.
+
+![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/095bd396-2fce-4cb9-9d9e-631c757d1c46)
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/7f5c6fdb-5781-4178-9aa8-70cd49286439)
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/52a1c74b-b73d-412c-b49f-2bd20ca0573f)
 
