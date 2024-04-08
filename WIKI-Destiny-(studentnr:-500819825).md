@@ -100,22 +100,54 @@ Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en fr
 </details>
 
 
+Excuses voor het misverstand. Hier is de feedbacksessie met de competenties opgenomen:
+
 ## Feedback sessie met groepje week 7
 <details>
 
 ### Product verslag: (wat heb je gedaan?)
 
+Ik begon de week een beetje in de war omdat iemand anders al aan mijn deel van het project had gewerkt. Dat zette me even op het verkeerde been. Danny gaf me advies om dropdownlists uit API's te halen omdat dat tijd bespaart en ze automatisch worden bijgewerkt. Dit betekende dat ik moest leren over het werken met backend en API's. Ik heb veel onderzoek gedaan door de code van ons team te bekijken, video's te kijken en online informatie op te zoeken. Ik probeerde een API te vinden waarin ik talen kon selecteren zonder een sleutel te gebruiken, maar het werkte nog niet en ik snapte niet waarom. Ook moesten we beslissen hoe we de registratievragen moesten opmaken. Samen met Quy hebben we besloten dat ze beter verdeeld kunnen worden over verschillende pagina's omdat dat gebruiksvriendelijker is. Quy gaat ervoor zorgen dat de vragen verdeeld worden, en dan is het aan mij om de pagina's op te maken.
 
 ### Proces verslag: (hoe heb je het gedaan?)
 
+Ik heb veel tijd besteed aan het leren over het werken met API's en backend, omdat dit nieuw voor me was. Ik heb goed gekeken naar de code van ons team, video's bekeken en online informatie gezocht. Ook heb ik overlegd met Quy over hoe we de registratievragen het beste kunnen opmaken.
 
 ### Feedback vragen: (vragen over de functionaliteit van je product)
 
+Ik heb geen specifieke vragen over de functionaliteit van mijn product op dit moment.
 
 ### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
 
+Ik heb momenteel geen specifieke hulp nodig, maar ik zal het laten weten als dat verandert.
 
 </details>
+## Feedback sessie met groepje week 8
+<details>
+
+### Product verslag: (wat heb je gedaan?)
+
+Deze week heb ik me beziggehouden met het opmaken van de registratiepagina's nadat Quy ze had verdeeld over losse pagina's. 
+
+We wilden het makkelijker maken voor gebruikers om hun taal te kiezen, dus heb ik gezocht naar een handige manier om dit te doen. Dit betekende dat ik een beetje back-end gedeelte moest toepassen op dit deel van de website. Ook ontdekte ik dat ik extra hulp nodig had om de talen op te nemen in de registratievragen, en dat was een uitdaging. 
+
+Ik heb ook gewerkt aan de dropdownlist in de filter dropdown op het home scherm denk hierbij aan de genres en consoles (net zoals bij de registratie vragen), en gelukkig ging dat beter omdat ik al wat ervaring had opgedaan. Uiteindelijk heb ik ook de profielpagina mooi gemaakt zodat gebruikers die kunnen aanpassen, ik liep wel tegen een aantal dingetjes aan in verband met het on overzichtelijke aantal css bestanden die ik in alle chaos had aangemaakt.
+
+### Proces verslag: (hoe heb je het gedaan?)
+
+Ik heb veel tijd besteed aan het zoeken naar de juiste hulpmiddelen en het oplossen van problemen die ik tegenkwam. Het was soms lastig, vooral wanneer ik nieuwe dingen moest leren. Maar ik heb goed mijn best gedaan om alles werkend te krijgen, hoe lang het ook af en toe duurde. Ook heb ik geleerd hoe ik feedback van anderen kan gebruiken om mijn werk te verbeteren.
+
+### Feedback vragen: (vragen over de functionaliteit van je product)
+
+Wat vinden jullie van de manier waarop de registratiepagina's en de profielpagina eruit zien?
+
+### Hulp vragen: (om hulp vragen bij een bepaald onderwerp)
+
+Waarom wilt mijn Javascript bestand niet werken als ze samen staan, maar wel als ze alleen staan?
+</details>
+
+
+
 
 ## Verantwoording aan de hand van competenties
 <details>
