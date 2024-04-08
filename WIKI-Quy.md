@@ -54,9 +54,11 @@ Zijn er suggesties voor aanvullende functies die de gebruikerservaring kunnen ve
 
 ## Concept
 Deze week heb ik besteed aan het maken van het formulier waar een nieuwe gebruiker benodigde informatie in moet vullen. Dit formulier bestaat uit meerdere pagina's. de antwoorden worden opgeslagen in de database om vervolgens op te halen wanneer dat nodig is.
+
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/c849dd73-2251-4e2f-a0a4-8e0db0b3df00)
 
 Ik heb bij de vraag waarbij de gebruiker zijn favoriete games kan toevoegen een veld toegevoegd waar de gebruiker zijn game kan opzoeken met een soort zoekmachine. Ik heb ervoor gezorgd dat de waarde van het invoerveld word opgezocht in de RAWG-API en de hoogste resultaten geeft als optie. De gebruiker kan vervolgens op een van de resultaten drukken om hem te selecteren. de gebruiker kan hem ook weer verwijderen door op de verwijderknop te drukken.
+
 ![image](https://github.com/QuyNg13/project-tech-team-5/assets/144113542/1a740801-1591-4f1e-ae44-6636dd21be43)
 
 zodra alle vragen zijn antwoord word de gebruiker ingelogd en verstuurd naar de homepagina.
