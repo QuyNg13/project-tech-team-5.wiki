@@ -15,7 +15,7 @@ Geen idee hoe ik dit kan verhelpen en wat ik in het vervolg anders kan doen.
 - Waarom lukt het mij niet om de API van Ivo op te halen?
 
 # Week 4 
-## Aanmaken databasen en samenwerken in Github
+## Aanmaken database en samenwerken in Github
 ### Proces
 Deze heb ik mij verdiept in hoe ik zelf een database kan aanmaken in MongoDB. Ik heb nu vooral de focus gelegd op het begrijpen van MongoDB en wat het doet. Ik heb in het registratieformulier dat ik had gemaakt voor het eerst een gebruiker toegevoegd. Net heb ik bij mijn team aangegeven dat ik graag wat meer duidelijkheid zou willen in de taken omdat het mij nu niet duidelijk is wie wat doet en welke data wij nodig hebben. Als team gaan wij op vrijdag bespreken
 
