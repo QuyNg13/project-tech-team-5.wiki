@@ -106,7 +106,11 @@ Ik merk dat ik het oprecht heel lastig vind om te schakelen tussen backend en fr
 
 ### Product verslag: (wat heb je gedaan?)
 
-Ik begon de week een beetje in de war omdat iemand anders al aan mijn deel van het project had gewerkt. Dat zette me even op het verkeerde been. Danny gaf me advies om dropdownlists uit API's te halen omdat dat tijd bespaart en ze automatisch worden bijgewerkt. Dit betekende dat ik moest leren over het werken met backend en API's. Ik heb veel onderzoek gedaan door de code van ons team te bekijken, video's te kijken en online informatie op te zoeken. Ik probeerde een API te vinden waarin ik talen kon selecteren zonder een sleutel te gebruiken, maar het werkte nog niet en ik snapte niet waarom. Ook moesten we beslissen hoe we de registratievragen moesten opmaken. Samen met Quy hebben we besloten dat ze beter verdeeld kunnen worden over verschillende pagina's omdat dat gebruiksvriendelijker is. Quy gaat ervoor zorgen dat de vragen verdeeld worden, en dan is het aan mij om de pagina's op te maken.
+Ik begon de week een beetje in de war omdat iemand anders al aan mijn deel van het project had gewerkt.
+
+Danny gaf me advies om dropdownlists uit API's te halen omdat dat tijd bespaart en ze automatisch worden bijgewerkt wanneer de API geüpdatet wordt. Dit betekende dat ik moest leren over het werken met backend en API's. Ik heb veel onderzoek gedaan door de code mijn teamgenoten te kijken, video's te kijken en online informatie op te zoeken. Ik probeerde een API te vinden waarin ik talen kon selecteren zonder een key te gebruiken, maar het werkte nog niet en ik snapte niet waarom. 
+
+Ook moesten we beslissen hoe we de registratievragen moesten opmaken. Samen met Quy hebben we besloten dat ze beter verdeeld kunnen worden over verschillende pagina's omdat dat gebruiksvriendelijker is. Quy gaat ervoor zorgen dat de vragen verdeeld worden, en dan is het aan mij om de pagina's op te maken.
 
 ### Proces verslag: (hoe heb je het gedaan?)
 
